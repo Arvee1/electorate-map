@@ -1,0 +1,6 @@
+# Interactive map of the 2025 Australian federal election, by division.
+# Python 3.10+
+streamlit==1.42.2
+streamlit-folium==0.25.0
+folium==0.19.7
+pandas==2.2.3
