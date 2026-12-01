@@ -1,0 +1,151 @@
+DivisionID,Division,State,Member,PartyAb,Party,FirstPrefVotes,FirstPrefPct,TcpVotes,TcpPct
+318,Bean,ACT,David SMITH,ALP,Australian Labor Party,42158,40.01,51700,50.34
+101,Canberra,ACT,Alicia PAYNE,ALP,Australian Labor Party,45133,47.3,64936,69.52
+102,Fenner,ACT,Andrew LEIGH,ALP,Australian Labor Party,50819,52.39,68088,72.08
+103,Banks,NSW,Zhi SOON,ALP,Australian Labor Party,36039,32.78,51830,52.39
+104,Barton,NSW,Ash AMBIHAIPAHAR,ALP,Australian Labor Party,47098,42.74,65971,66.0
+105,Bennelong,NSW,Jerome LAXALE,ALP,Australian Labor Party,49801,42.56,65076,59.26
+106,Berowra,NSW,Julian LEESER,LP,Liberal,48210,39.05,59673,51.63
+107,Blaxland,NSW,Jason CLARE,ALP,Australian Labor Party,40001,40.12,62474,71.9
+108,Bradfield,NSW,Nicolette BOELE,IND,Independent,30309,25.5,56114,50.01
+109,Calare,NSW,Andrew GEE,IND,Independent,25172,21.79,60338,56.78
+111,Chifley,NSW,Ed HUSIC,ALP,Australian Labor Party,47078,45.52,62440,69.83
+112,Cook,NSW,Simon KENNEDY,LP,Liberal,51121,45.89,60834,57.19
+113,Cowper,NSW,Pat CONAGHAN,NP,The Nationals,40836,34.14,56609,52.54
+114,Cunningham,NSW,Alison BYRNES,ALP,Australian Labor Party,51607,42.28,77970,67.52
+115,Dobell,NSW,Emma McBRIDE,ALP,Australian Labor Party,44268,39.49,61465,59.43
+117,Eden-Monaro,NSW,Kristy McBAIN,ALP,Australian Labor Party,46088,40.46,61270,57.21
+118,Farrer,NSW,Sussan LEY,LP,Liberal,44743,39.49,57916,56.19
+119,Fowler,NSW,Dai LE,IND,Independent,31108,28.8,48956,52.68
+120,Gilmore,NSW,Fiona PHILLIPS,ALP,Australian Labor Party,42342,35.5,61223,55.13
+121,Grayndler,NSW,Anthony ALBANESE,ALP,Australian Labor Party,59364,51.33,74138,66.86
+122,Greenway,NSW,Michelle ROWLAND,ALP,Australian Labor Party,51802,46.9,65518,63.76
+124,Hughes,NSW,David MONCRIEFF,ALP,Australian Labor Party,38331,35.66,52152,53.06
+125,Hume,NSW,Angus TAYLOR,LP,Liberal,43615,39.94,57747,58.06
+126,Hunter,NSW,Dan REPACHOLI,ALP,Australian Labor Party,48582,40.0,65926,59.04
+127,Kingsford Smith,NSW,Matt THISTLETHWAITE,ALP,Australian Labor Party,50346,47.83,66604,67.19
+128,Lindsay,NSW,Melissa McINTOSH,LP,Liberal,39003,35.4,51804,52.78
+130,Lyne,NSW,Alison PENFOLD,NP,The Nationals,39629,32.93,65369,59.78
+131,Macarthur,NSW,Mike FREELANDER,ALP,Australian Labor Party,45080,43.46,61365,65.61
+132,Mackellar,NSW,Sophie SCAMPS,IND,Independent,42482,35.18,62255,55.66
+133,Macquarie,NSW,Susan TEMPLEMAN,ALP,Australian Labor Party,46773,40.86,63306,57.71
+315,McMahon,NSW,Chris BOWEN,ALP,Australian Labor Party,44537,40.7,57742,59.02
+134,Mitchell,NSW,Alex HAWKE,LP,Liberal,50758,43.87,58949,53.81
+135,New England,NSW,Barnaby JOYCE,NP,The Nationals,59711,49.69,76680,67.06
+136,Newcastle,NSW,Sharon CLAYDON,ALP,Australian Labor Party,49054,42.14,71244,65.8
+138,Page,NSW,Kevin HOGAN,NP,The Nationals,48049,40.47,63788,59.29
+139,Parkes,NSW,Jamie CHAFFEY,NP,The Nationals,41912,35.9,66047,62.97
+140,Parramatta,NSW,Andrew CHARLTON,ALP,Australian Labor Party,46427,43.49,60790,62.55
+249,Paterson,NSW,Meryl SWANSON,ALP,Australian Labor Party,40290,33.95,61841,56.89
+144,Reid,NSW,Sally SITOU,ALP,Australian Labor Party,49166,45.68,62762,62.01
+145,Richmond,NSW,Justine ELLIOT,ALP,Australian Labor Party,31901,28.09,62975,60.0
+250,Riverina,NSW,Michael McCORMACK,NP,The Nationals,42678,35.78,66276,62.62
+146,Robertson,NSW,Gordon REID,ALP,Australian Labor Party,45411,42.7,60235,59.37
+148,Shortland,NSW,Pat CONROY,ALP,Australian Labor Party,48222,41.99,66494,61.51
+149,Sydney,NSW,Tanya PLIBERSEK,ALP,Australian Labor Party,59153,53.09,76089,70.95
+151,Warringah,NSW,Zali STEGGALL,IND,Independent,45590,37.86,70318,61.2
+251,Watson,NSW,Tony BURKE,ALP,Australian Labor Party,39763,39.84,55099,66.52
+152,Wentworth,NSW,Allegra SPENDER,IND,Independent,40284,35.48,64429,58.34
+153,Werriwa,NSW,Anne Maree STANLEY,ALP,Australian Labor Party,35785,33.8,49742,56.77
+150,Whitlam,NSW,Carol BERRY,ALP,Australian Labor Party,42230,34.84,61486,56.25
+306,Lingiari,NT,Marion SCRYMGOUR,ALP,Australian Labor Party,20372,42.63,26524,58.13
+307,Solomon,NT,Luke John GOSLING,ALP,Australian Labor Party,19751,31.67,30853,51.31
+304,Blair,QLD,Shayne NEUMANN,ALP,Australian Labor Party,42825,34.21,65156,55.71
+310,Bonner,QLD,Kara COOK,ALP,Australian Labor Party,39154,37.76,54506,55.0
+155,Bowman,QLD,Henry PIKE,LNP,Liberal National Party of Queensland,42777,38.2,56615,52.43
+156,Brisbane,QLD,Madonna JARRETT,ALP,Australian Labor Party,35607,31.13,65295,58.96
+157,Capricornia,QLD,Michelle LANDRY,LNP,Liberal National Party of Queensland,36074,35.3,55085,55.83
+158,Dawson,QLD,Andrew WILLCOX,LNP,Liberal National Party of Queensland,41043,39.73,60881,61.83
+252,Dickson,QLD,Ali FRANCE,ALP,Australian Labor Party,35502,32.2,59115,55.99
+159,Fadden,QLD,Cameron CALDWELL,LNP,Liberal National Party of Queensland,45627,38.6,63364,56.88
+160,Fairfax,QLD,Ted O'BRIEN,LNP,Liberal National Party of Queensland,42075,35.89,59110,53.23
+161,Fisher,QLD,Andrew WALLACE,LNP,Liberal National Party of Queensland,44100,35.2,66385,56.03
+311,Flynn,QLD,Colin BOYCE,LNP,Liberal National Party of Queensland,36502,34.93,58762,60.24
+162,Forde,QLD,Rowan HOLZBERGER,ALP,Australian Labor Party,36821,32.03,55662,51.77
+163,Griffith,QLD,Renee COFFEY,ALP,Australian Labor Party,37686,33.75,66154,60.57
+164,Groom,QLD,Garth HAMILTON,LNP,Liberal National Party of Queensland,42302,38.99,57467,55.67
+165,Herbert,QLD,Phillip THOMPSON,LNP,Liberal National Party of Queensland,47941,46.25,62374,63.41
+166,Hinkler,QLD,David BATT,LNP,Liberal National Party of Queensland,41569,36.25,61534,56.26
+167,Kennedy,QLD,Bob KATTER,KAP,Katter's Australian Party (KAP),39219,37.85,63888,65.75
+168,Leichhardt,QLD,Matt SMITH,ALP,Australian Labor Party,34488,33.86,52967,56.06
+169,Lilley,QLD,Anika WELLS,ALP,Australian Labor Party,48582,44.99,68030,64.52
+302,Longman,QLD,Terry YOUNG,LNP,Liberal National Party of Queensland,43960,34.63,61099,50.11
+170,Maranoa,QLD,David LITTLEPROUD,LNP,Liberal National Party of Queensland,51947,50.29,68476,70.1
+171,McPherson,QLD,Leon REBELLO,LNP,Liberal National Party of Queensland,34918,32.88,52920,54.44
+172,Moncrieff,QLD,Angie BELL,LNP,Liberal National Party of Queensland,42047,39.05,58991,58.8
+173,Moreton,QLD,Julie-Ann CAMPBELL,ALP,Australian Labor Party,39697,40.48,62014,66.09
+174,Oxley,QLD,Milton DICK,ALP,Australian Labor Party,54891,50.74,72003,69.19
+175,Petrie,QLD,Emma COMER,ALP,Australian Labor Party,42538,35.29,59761,51.17
+176,Rankin,QLD,Jim CHALMERS,ALP,Australian Labor Party,45303,46.24,60092,65.55
+177,Ryan,QLD,Elizabeth WATSON-BROWN,GRN,The Greens,29986,28.13,55112,53.27
+178,Wide Bay,QLD,Llew O'BRIEN,LNP,Liberal National Party of Queensland,41055,37.33,60546,57.63
+316,Wright,QLD,Scott BUCHHOLZ,LNP,Liberal National Party of Queensland,39809,31.97,67764,57.98
+179,Adelaide,SA,Steve GEORGANAS,ALP,Australian Labor Party,53036,44.73,78796,69.07
+180,Barker,SA,Tony PASIN,LP,Liberal,52460,44.59,68465,62.98
+182,Boothby,SA,Louise MILLER-FROST,ALP,Australian Labor Party,50015,41.52,71698,61.1
+183,Grey,SA,Tom VENNING,LP,Liberal,37287,32.4,58402,54.64
+185,Hindmarsh,SA,Mark BUTLER,ALP,Australian Labor Party,54145,45.09,74623,66.35
+186,Kingston,SA,Amanda RISHWORTH,ALP,Australian Labor Party,59758,50.79,79721,70.74
+187,Makin,SA,Tony ZAPPIA,ALP,Australian Labor Party,50764,44.87,68633,64.66
+188,Mayo,SA,Rebekha SHARKIE,XEN,Centre Alliance,37453,28.86,81231,64.89
+325,Spence,SA,Matt BURNELL,ALP,Australian Labor Party,49463,40.69,72903,65.34
+190,Sturt,SA,Claire CLUTTERHAM,ALP,Australian Labor Party,41333,34.11,66326,56.62
+192,Bass,TAS,Jess TEESDALE,ALP,Australian Labor Party,28375,38.02,41532,58.01
+193,Braddon,TAS,Anne URQUHART,ALP,Australian Labor Party,29579,37.73,42809,57.2
+319,Clark,TAS,Andrew WILKIE,IND,Independent,33011,47.7,47531,70.38
+195,Franklin,TAS,Julie COLLINS,ALP,Australian Labor Party,29842,37.87,44179,57.78
+196,Lyons,TAS,Rebecca WHITE,ALP,Australian Labor Party,33100,40.1,47316,61.58
+197,Aston,VIC,Mary DOYLE,ALP,Australian Labor Party,40926,35.38,58690,53.43
+198,Ballarat,VIC,Catherine KING,ALP,Australian Labor Party,44273,40.81,63419,60.66
+200,Bendigo,VIC,Lisa CHESTERS,ALP,Australian Labor Party,35771,31.7,54800,51.4
+201,Bruce,VIC,Julian HILL,ALP,Australian Labor Party,49610,42.53,70751,64.62
+203,Calwell,VIC,Basem ABDO,ALP,Australian Labor Party,27423,27.29,49481,55.08
+204,Casey,VIC,Aaron VIOLI,LP,Liberal,45194,39.08,58479,52.89
+205,Chisholm,VIC,Carina GARLAND,ALP,Australian Labor Party,43655,37.82,62773,55.7
+320,Cooper,VIC,Ged KEARNEY,ALP,Australian Labor Party,45151,40.75,64246,59.72
+328,Corangamite,VIC,Libby COKER,ALP,Australian Labor Party,38814,35.92,60381,58.05
+208,Corio,VIC,Richard MARLES,ALP,Australian Labor Party,47221,41.49,69698,63.23
+209,Deakin,VIC,Matt GREGG,ALP,Australian Labor Party,40177,33.43,61014,52.82
+210,Dunkley,VIC,Jodie BELYEA,ALP,Australian Labor Party,41792,36.43,62314,57.08
+211,Flinders,VIC,Zoe McKENZIE,LP,Liberal,47375,39.75,60090,52.29
+321,Fraser,VIC,Daniel MULINO,ALP,Australian Labor Party,45786,40.98,63649,59.23
+212,Gellibrand,VIC,Tim WATTS,ALP,Australian Labor Party,49044,45.1,68489,65.1
+213,Gippsland,VIC,Darren CHESTER,NP,The Nationals,55036,50.65,72656,69.36
+214,Goldstein,VIC,Tim WILSON,LP,Liberal,50228,42.25,57924,50.08
+309,Gorton,VIC,Alice JORDAN-BAIRD,ALP,Australian Labor Party,48834,41.16,68380,60.28
+326,Hawke,VIC,Sam RAE,ALP,Australian Labor Party,40619,37.52,59830,57.63
+216,Holt,VIC,Cassandra FERNANDO,ALP,Australian Labor Party,44686,43.32,63538,64.03
+217,Hotham,VIC,Clare O'NEIL,ALP,Australian Labor Party,51880,47.21,71012,66.86
+218,Indi,VIC,Helen HAINES,IND,Independent,44723,39.92,62014,58.64
+219,Isaacs,VIC,Mark DREYFUS,ALP,Australian Labor Party,53454,47.67,69604,64.34
+220,Jagajaga,VIC,Kate THWAITES,ALP,Australian Labor Party,47284,41.34,69858,62.88
+221,Kooyong,VIC,Monique RYAN,IND,Independent,38955,33.22,58200,50.67
+223,La Trobe,VIC,Jason WOOD,LP,Liberal,40547,37.79,53944,52.06
+222,Lalor,VIC,Joanne RYAN,ALP,Australian Labor Party,43284,41.86,62761,63.21
+322,Macnamara,VIC,Josh BURNS,ALP,Australian Labor Party,36228,35.32,62004,61.8
+224,Mallee,VIC,Anne WEBSTER,NP,The Nationals,51553,46.34,71597,69.04
+225,Maribyrnong,VIC,Jo BRISKEY,ALP,Australian Labor Party,46064,40.3,69660,62.65
+226,McEwen,VIC,Rob MITCHELL,ALP,Australian Labor Party,39079,35.43,57288,54.76
+228,Melbourne,VIC,Sarah WITTY,ALP,Australian Labor Party,30541,30.58,51663,53.02
+229,Menzies,VIC,Gabriel NG,ALP,Australian Labor Party,38012,33.36,55894,51.08
+323,Monash,VIC,Mary ALDRED,LP,Liberal,32579,29.93,55451,54.09
+324,Nicholls,VIC,Sam BIRRELL,NP,The Nationals,48762,43.93,67887,64.38
+232,Scullin,VIC,Andrew GILES,ALP,Australian Labor Party,43348,41.48,62072,64.29
+233,Wannon,VIC,Dan TEHAN,LP,Liberal,47312,41.32,57749,53.27
+234,Wills,VIC,Peter KHALIL,ALP,Australian Labor Party,39069,34.01,56459,51.43
+235,Brand,WA,Madeleine KING,ALP,Australian Labor Party,43014,44.31,62766,66.92
+329,Bullwinkel,WA,Trish COOK,ALP,Australian Labor Party,33436,30.81,52865,50.51
+317,Burt,WA,Matt KEOGH,ALP,Australian Labor Party,46123,44.64,64845,65.71
+236,Canning,WA,Andrew HASTIE,LP,Liberal,42794,41.11,56917,56.55
+237,Cowan,WA,Anne ALY,ALP,Australian Labor Party,44826,43.38,61179,63.63
+238,Curtin,WA,Kate CHANEY,IND,Independent,33952,31.69,56118,53.27
+312,Durack,WA,Melissa PRICE,LP,Liberal,28920,30.79,52912,60.15
+239,Forrest,WA,Ben SMALL,LP,Liberal,31011,29.56,51952,52.24
+240,Fremantle,WA,Josh WILSON,ALP,Australian Labor Party,39427,37.23,51765,50.69
+305,Hasluck,WA,Tania LAWRENCE,ALP,Australian Labor Party,46203,46.42,63039,65.97
+242,Moore,WA,Tom FRENCH,ALP,Australian Labor Party,34734,30.96,56502,52.89
+243,O'Connor,WA,Rick WILSON,LP,Liberal,34488,32.61,63356,63.28
+244,Pearce,WA,Tracey ROBERTS,ALP,Australian Labor Party,39303,38.84,55360,56.44
+245,Perth,WA,Patrick GORMAN,ALP,Australian Labor Party,42947,42.0,66350,66.51
+247,Swan,WA,Zaneta MASCARENHAS,ALP,Australian Labor Party,41897,41.32,62888,63.99
+248,Tangney,WA,Sam LIM,ALP,Australian Labor Party,47175,41.52,63253,56.99

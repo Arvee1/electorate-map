@@ -1,0 +1,8 @@
+# Downloaded AEC source data + intermediate shapefile extraction
+build_cache/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
