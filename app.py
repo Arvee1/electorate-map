@@ -64,12 +64,46 @@ COLOUR_MODES = {
     "margin": "Seat margin (2CP)",
     "swing": "Two-party swing",
     "turnout": "Turnout",
+    "donations": "Declared candidate donations (2025)",
 }
+# Donation bands: (lower bound inclusive, label, colour).  Totals are very
+# skewed ($0 to over $2m), so bands read better than a continuous scale.
+DONATION_BANDS = [
+    (0, "$0", "#EEEEEE"),
+    (1, "$1 – $9,999", "#DADAEB"),
+    (10_000, "$10,000 – $99,999", "#BCBDDC"),
+    (100_000, "$100,000 – $499,999", "#9E9AC8"),
+    (500_000, "$500,000 – $999,999", "#756BB1"),
+    (1_000_000, "$1 million or more", "#54278F"),
+]
 SWING_LIMIT = 10.0   # points; colour scale is clipped to ±this
 MISSING_COLOUR = "#DDDDDD"
 
 
 # ---- data ----------------------------------------------------------------
+
+def donation_fields(d: dict) -> dict:
+    """Flat donation columns for one seat's KML details."""
+    don = d["donations_2025"] or {"total": 0, "returns_with_donations": 0,
+                                  "returns": 0, "candidates": []}
+    top = max(don["candidates"], key=lambda c: c["amount"], default=None)
+    return {
+        "Donations": don["total"],
+        "DonationReturns": f"{don['returns_with_donations']} of {don['returns']}",
+        "DonationsPerVote": don["total"] / d["formal_votes"],
+        "TopRecipient": f"{top['candidate']} ({top['party']})" if top else None,
+        "TopRecipientAmount": top["amount"] if top else 0,
+    }
+
+
+def donation_band(amount: float) -> tuple[str, str]:
+    """(label, colour) of the band an amount falls in."""
+    label, colour = DONATION_BANDS[0][1:]
+    for lower, band_label, band_colour in DONATION_BANDS:
+        if amount >= lower:
+            label, colour = band_label, band_colour
+    return label, colour
+
 
 @st.cache_data(show_spinner="Loading election results…")
 def load_seats() -> tuple[pd.DataFrame, dict]:
@@ -97,6 +131,7 @@ def load_seats() -> tuple[pd.DataFrame, dict]:
             "SwingToLabor": d["swing_to_labor"],
             "Turnout": d["turnout_pct"],
             "FormalVotes": d["formal_votes"],
+            **donation_fields(d),
         }
         for name, d in details.items()
     ])
@@ -140,6 +175,8 @@ def popup_html(division: str, row: pd.Series) -> str:
         ("Swing", fmt_swing(row["SwingToLabor"])),
         ("1st pref", f"{row['FirstPrefPct']:.2f}% ({row['FirstPrefVotes']:,} votes)"),
         ("Turnout", f"{row['Turnout']:.2f}%"),
+        ("Donations", f"${row['Donations']:,} declared by candidates "
+                      f"({row['DonationReturns']} returns)"),
     ]
     body = "".join(
         f'<tr><th style="text-align:left;padding-right:8px;vertical-align:top;">{e(k)}</th>'
@@ -237,6 +274,14 @@ def colouring(mode: str, seats: pd.DataFrame, party_names: dict[str, str]):
             [("No two-party figure", MISSING_COLOUR)],
             gradient=(colours, [f"≤ −{lim}", "0", f"≥ +{lim}"]),
             note="Blue: swing away from Labor. Red: swing to Labor.")
+    if mode == "donations":
+        counts = seats["Donations"].map(lambda a: donation_band(a)[0]).value_counts()
+        items = [(f"{label} ({int(counts.get(label, 0))})", colour)
+                 for _, label, colour in DONATION_BANDS]
+        return (lambda r: donation_band(r["Donations"])[1]), legend_html(
+            "Declared candidate donations, 2025", items,
+            note="Seats per band in brackets. Total declared across all "
+                 "candidate returns in the seat.")
     # turnout
     lo, hi = float(seats["Turnout"].min()), float(seats["Turnout"].max())
     cmap = cm.linear.YlGnBu_09.scale(lo, hi)
@@ -316,24 +361,122 @@ def first_prefs_chart(prefs: list[dict]) -> alt.Chart:
     )
 
 
+def money_table(df: pd.DataFrame, money: list[str], counts: list[str] = (),
+                **kwargs) -> None:
+    """st.dataframe with $ and thousands separators on the given columns.
+
+    Formatting is done with a pandas Styler (Streamlit 1.42 has no currency
+    preset), so the columns still sort by their numeric values.
+    """
+    fmt = {c: "${:,.0f}" for c in money} | {c: "{:,.0f}" for c in counts}
+    st.dataframe(df.style.format(fmt), hide_index=True,
+                 use_container_width=True, **kwargs)
+
+
 def donations_section(title: str, don: dict | None) -> None:
     if not don:
         return
     st.markdown(f"**{title}:** ${don['total']:,} declared, from "
                 f"{don['returns_with_donations']} of {don['returns']} candidate returns")
     if don["candidates"]:
-        st.dataframe(
-            pd.DataFrame(don["candidates"]).rename(columns=str.capitalize),
-            hide_index=True, use_container_width=True,
-            column_config={"Amount": st.column_config.NumberColumn(format="$%d")},
-        )
+        money_table(pd.DataFrame(don["candidates"]).rename(columns=str.capitalize),
+                    money=["Amount"], counts=["Donors"])
     if don["named_donors"]:
         st.caption("Largest named donors")
-        st.dataframe(
-            pd.DataFrame(don["named_donors"]).rename(columns=str.capitalize),
-            hide_index=True, use_container_width=True,
-            column_config={"Amount": st.column_config.NumberColumn(format="$%d")},
+        money_table(pd.DataFrame(don["named_donors"]).rename(columns=str.capitalize),
+                    money=["Amount"])
+
+
+def funding_section(filtered: pd.DataFrame, details: dict) -> None:
+    st.subheader("Funding and donations")
+    st.caption(
+        "Donations declared to the AEC by House candidates for the 2025 "
+        "election, for the divisions currently shown. Many donations go to "
+        "parties rather than candidates, so a low seat figure does not mean "
+        "no money was raised. Named donors are shown only above $16,900.")
+    if filtered.empty:
+        st.info("No divisions match the current filters.")
+        return
+
+    c = st.columns(4)
+    c[0].metric("Total declared", f"${int(filtered['Donations'].sum()):,}")
+    c[1].metric("Seats with any declared donations",
+                f"{int((filtered['Donations'] > 0).sum())} of {len(filtered)}")
+    c[2].metric("Median per seat", f"${int(filtered['Donations'].median()):,}")
+    top = filtered.loc[filtered["Donations"].idxmax()]
+    c[3].metric(f"Highest seat: {top['Division']}", f"${int(top['Donations']):,}")
+
+    left, right = st.columns([3, 4])
+    with left:
+        st.markdown("**Seats with the most declared candidate donations**")
+        top_seats = filtered.nlargest(15, "Donations")
+        top_seats = top_seats[top_seats["Donations"] > 0].assign(
+            colour=lambda df: df["PartyAb"].map(party_colour),
+            winner=lambda df: df["Member"] + " (" + df["Party"] + ")")
+        chart = (
+            alt.Chart(top_seats)
+            .mark_bar()
+            .encode(
+                x=alt.X("Donations:Q", title="Declared donations ($)",
+                        axis=alt.Axis(format="$.2~s")),
+                y=alt.Y("Division:N", sort="-x", title=None),
+                color=alt.Color("colour:N", scale=None, legend=None),
+                tooltip=[alt.Tooltip("Division:N"),
+                         alt.Tooltip("Donations:Q", title="Declared", format="$,"),
+                         alt.Tooltip("TopRecipient:N", title="Largest recipient"),
+                         alt.Tooltip("winner:N", title="2025 winner")],
+            )
+            .properties(height=max(120, 26 * len(top_seats)))
         )
+        st.altair_chart(chart, use_container_width=True)
+        st.caption("Bars coloured by the 2025 winning party.")
+    with right:
+        st.markdown("**Candidates with the most declared donations**")
+        cands = pd.DataFrame([
+            {**c, "division": name}
+            for name in filtered["Division"]
+            for c in (details[name]["donations_2025"] or {"candidates": []})["candidates"]
+        ])
+        if cands.empty:
+            st.write("No candidate donations declared in these divisions.")
+        else:
+            money_table(
+                cands.nlargest(15, "amount")[
+                    ["candidate", "party", "division", "amount", "donors"]],
+                money=["amount"], counts=["donors"],
+                column_config={"candidate": "Candidate", "party": "Party",
+                               "division": "Division", "amount": "Amount",
+                               "donors": "Donors"},
+            )
+
+    named = pd.DataFrame([
+        {**n, "division": name}
+        for name in filtered["Division"]
+        for n in (details[name]["donations_2025"] or {"named_donors": []})["named_donors"]
+    ])
+    if not named.empty:
+        st.markdown("**Largest named donors to candidates**")
+        money_table(
+            named.nlargest(15, "amount")[["donor", "recipient", "division", "amount"]],
+            money=["amount"],
+            column_config={"donor": "Donor", "recipient": "Recipient",
+                           "division": "Division", "amount": "Amount"},
+        )
+
+    money = {d["party_money_2024_25"]["party"]: d["party_money_2024_25"]
+             for d in details.values() if d["party_money_2024_25"]}
+    st.markdown("**Party-wide money, 2024–25 (all branches, national)**")
+    money_table(
+        pd.DataFrame(money.values())
+        .sort_values("total_receipts", ascending=False)[
+            ["party", "total_receipts", "itemised_donations"]],
+        money=["total_receipts", "itemised_donations"],
+        column_config={"party": "Party", "total_receipts": "Total receipts",
+                       "itemised_donations": "Itemised as donations"},
+    )
+    st.caption("Annual returns for each party's branches combined, including "
+               "money moved between branches. Not specific to any seat, and "
+               "not affected by the filters.")
 
 
 def seat_detail(filtered: pd.DataFrame, details: dict) -> None:
@@ -379,14 +522,12 @@ def seat_detail(filtered: pd.DataFrame, details: dict) -> None:
                           d["donations_2026_by_election"])
         if d["mp_annual_returns"]:
             st.caption("Sitting MP's own annual returns")
-            st.dataframe(
+            money_table(
                 pd.DataFrame([{"Year": y, **v} for y, v in d["mp_annual_returns"].items()])
                 .rename(columns=str.capitalize),
-                hide_index=True, use_container_width=True,
-                column_config={"Amount": st.column_config.NumberColumn(format="$%d")},
-            )
+                money=["Amount"], counts=["Donors"])
         if d["party_money_2024_25"]:
-            st.caption(f"Party-wide money 2024–25: {d['party_money_2024_25']}")
+            st.caption(f"Party-wide money 2024–25: {d['party_money_2024_25']['text']}")
         if d["about_donations"]:
             st.caption(d["about_donations"])
 
@@ -396,11 +537,11 @@ def results_table(filtered: pd.DataFrame, total: int) -> None:
     table = filtered[["Division", "State", "SittingMP", "CurrentParty", "Side",
                       "Member", "Party", "RunnerUp", "RunnerUpParty",
                       "TcpPct", "MarginPts", "MarginClass", "SwingToLabor",
-                      "FirstPrefPct", "Turnout", "FormalVotes"]]
-    st.dataframe(
+                      "FirstPrefPct", "Turnout", "FormalVotes",
+                      "Donations", "DonationsPerVote", "TopRecipient"]]
+    money_table(
         table,
-        use_container_width=True,
-        hide_index=True,
+        money=["Donations"], counts=["FormalVotes"],
         column_config={
             "SittingMP": "Sitting MP",
             "CurrentParty": "Current party",
@@ -414,7 +555,11 @@ def results_table(filtered: pd.DataFrame, total: int) -> None:
             "SwingToLabor": st.column_config.NumberColumn("Swing to ALP", format="%+.2f"),
             "FirstPrefPct": st.column_config.NumberColumn("1st pref %", format="%.2f"),
             "Turnout": st.column_config.NumberColumn("Turnout %", format="%.2f"),
-            "FormalVotes": st.column_config.NumberColumn("Formal votes", format="%d"),
+            "FormalVotes": "Formal votes",
+            "Donations": "Candidate donations",
+            "DonationsPerVote": st.column_config.NumberColumn(
+                "Donations per formal vote", format="$%.2f"),
+            "TopRecipient": "Largest recipient",
         },
     )
 
@@ -480,6 +625,7 @@ def main() -> None:
 
     headline_metrics(filtered)
     render_map(filtered, geojson, mode, party_names)
+    funding_section(filtered, details)
     seat_detail(filtered, details)
     results_table(filtered, len(seats))
 

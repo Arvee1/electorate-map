@@ -8,7 +8,8 @@ federal election.
 
 - **Colour divisions by** winning party (2025), *current* party (after
   by-elections and defections), seat margin (marginal / fairly safe / safe),
-  two-party swing, or turnout, with an on-map legend
+  two-party swing, turnout, or declared candidate donations, with a legend
+  beside the map
 - **Headline counts**: government / opposition / crossbench seats, marginal
   seats, and seats that have changed party since the election
 - **Popups** with sitting MP and role, 2025 winner and runner-up, 2CP result,
@@ -17,10 +18,15 @@ federal election.
 - **Sidebar filters** for state/territory, party, side in parliament, seat
   margin and "changed since 2025", plus a **search box** (division, 2025
   winner or sitting MP)
+- **Funding and donations**: total, median and highest declared candidate
+  donations for the divisions shown; the seats and candidates with the most
+  declared donations; the largest named donors; and party-wide receipts for
+  2024–25
 - **Division detail**: first-preference breakdown chart and declared candidate
   donations (including the 2026 Farrer by-election), largest named donors and
   the MP's own annual returns where available
-- **Results table** below the map
+- **Results table** below the map, including candidate donations, donations
+  per formal vote and the largest recipient in each seat
 
 ## Requirements
 

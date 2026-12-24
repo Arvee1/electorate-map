@@ -77,7 +77,12 @@
   },
   "donations_2026_by_election": null,
   "mp_annual_returns": null,
-  "party_money_2024_25": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat.",
+  "party_money_2024_25": {
+   "party": "Labor",
+   "total_receipts": 161752717,
+   "itemised_donations": 29931769,
+   "text": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat."
+  },
   "about_donations": "As declared to the AEC. Many donations go to parties, so a low seat figure does not mean no money was raised. Named donors are shown only above $16,900.",
   "sources": "AEC 2025 results via Plain Politics; AEC boundaries March 2025; AEC Transparency Register; Parliament of Australia. Downloaded 25 Dec 2026. Not an official AEC product."
  },
@@ -164,7 +169,12 @@
   },
   "donations_2026_by_election": null,
   "mp_annual_returns": null,
-  "party_money_2024_25": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat.",
+  "party_money_2024_25": {
+   "party": "Labor",
+   "total_receipts": 161752717,
+   "itemised_donations": 29931769,
+   "text": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat."
+  },
   "about_donations": "As declared to the AEC. Many donations go to parties, so a low seat figure does not mean no money was raised. Named donors are shown only above $16,900.",
   "sources": "AEC 2025 results via Plain Politics; AEC boundaries March 2025; AEC Transparency Register; Parliament of Australia. Downloaded 25 Dec 2026. Not an official AEC product."
  },
@@ -240,7 +250,12 @@
   },
   "donations_2026_by_election": null,
   "mp_annual_returns": null,
-  "party_money_2024_25": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat.",
+  "party_money_2024_25": {
+   "party": "Labor",
+   "total_receipts": 161752717,
+   "itemised_donations": 29931769,
+   "text": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat."
+  },
   "about_donations": "As declared to the AEC. Many donations go to parties, so a low seat figure does not mean no money was raised. Named donors are shown only above $16,900.",
   "sources": "AEC 2025 results via Plain Politics; AEC boundaries March 2025; AEC Transparency Register; Parliament of Australia. Downloaded 25 Dec 2026. Not an official AEC product."
  },
@@ -327,7 +342,12 @@
   },
   "donations_2026_by_election": null,
   "mp_annual_returns": null,
-  "party_money_2024_25": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat.",
+  "party_money_2024_25": {
+   "party": "Labor",
+   "total_receipts": 161752717,
+   "itemised_donations": 29931769,
+   "text": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat."
+  },
   "about_donations": "As declared to the AEC. Many donations go to parties, so a low seat figure does not mean no money was raised. Named donors are shown only above $16,900.",
   "sources": "AEC 2025 results via Plain Politics; AEC boundaries March 2025; AEC Transparency Register; Parliament of Australia. Downloaded 25 Dec 2026. Not an official AEC product."
  },
@@ -413,7 +433,12 @@
     "donors": 1
    }
   },
-  "party_money_2024_25": "Liberal and LNP, all branches: $205,442,684 total receipts, including $32,705,191 itemised as donations. Includes money moved between branches. Not specific to this seat.",
+  "party_money_2024_25": {
+   "party": "Liberal and LNP",
+   "total_receipts": 205442684,
+   "itemised_donations": 32705191,
+   "text": "Liberal and LNP, all branches: $205,442,684 total receipts, including $32,705,191 itemised as donations. Includes money moved between branches. Not specific to this seat."
+  },
   "about_donations": "As declared to the AEC. Many donations go to parties, so a low seat figure does not mean no money was raised. Named donors are shown only above $16,900.",
   "sources": "AEC 2025 results via Plain Politics; AEC boundaries March 2025; AEC Transparency Register; Parliament of Australia. Downloaded 25 Dec 2026. Not an official AEC product."
  },
@@ -484,7 +509,12 @@
   },
   "donations_2026_by_election": null,
   "mp_annual_returns": null,
-  "party_money_2024_25": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat.",
+  "party_money_2024_25": {
+   "party": "Labor",
+   "total_receipts": 161752717,
+   "itemised_donations": 29931769,
+   "text": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat."
+  },
   "about_donations": "As declared to the AEC. Many donations go to parties, so a low seat figure does not mean no money was raised. Named donors are shown only above $16,900.",
   "sources": "AEC 2025 results via Plain Politics; AEC boundaries March 2025; AEC Transparency Register; Parliament of Australia. Downloaded 25 Dec 2026. Not an official AEC product."
  },
@@ -553,7 +583,12 @@
   },
   "donations_2026_by_election": null,
   "mp_annual_returns": null,
-  "party_money_2024_25": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat.",
+  "party_money_2024_25": {
+   "party": "Labor",
+   "total_receipts": 161752717,
+   "itemised_donations": 29931769,
+   "text": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat."
+  },
   "about_donations": "As declared to the AEC. Many donations go to parties, so a low seat figure does not mean no money was raised. Named donors are shown only above $16,900.",
   "sources": "AEC 2025 results via Plain Politics; AEC boundaries March 2025; AEC Transparency Register; Parliament of Australia. Downloaded 25 Dec 2026. Not an official AEC product."
  },
@@ -636,7 +671,12 @@
     "donors": 0
    }
   },
-  "party_money_2024_25": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat.",
+  "party_money_2024_25": {
+   "party": "Labor",
+   "total_receipts": 161752717,
+   "itemised_donations": 29931769,
+   "text": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat."
+  },
   "about_donations": "As declared to the AEC. Many donations go to parties, so a low seat figure does not mean no money was raised. Named donors are shown only above $16,900.",
   "sources": "AEC 2025 results via Plain Politics; AEC boundaries March 2025; AEC Transparency Register; Parliament of Australia. Downloaded 25 Dec 2026. Not an official AEC product."
  },
@@ -727,7 +767,12 @@
   },
   "donations_2026_by_election": null,
   "mp_annual_returns": null,
-  "party_money_2024_25": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat.",
+  "party_money_2024_25": {
+   "party": "Labor",
+   "total_receipts": 161752717,
+   "itemised_donations": 29931769,
+   "text": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat."
+  },
   "about_donations": "As declared to the AEC. Many donations go to parties, so a low seat figure does not mean no money was raised. Named donors are shown only above $16,900.",
   "sources": "AEC 2025 results via Plain Politics; AEC boundaries March 2025; AEC Transparency Register; Parliament of Australia. Downloaded 25 Dec 2026. Not an official AEC product."
  },
@@ -814,7 +859,12 @@
   },
   "donations_2026_by_election": null,
   "mp_annual_returns": null,
-  "party_money_2024_25": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat.",
+  "party_money_2024_25": {
+   "party": "Labor",
+   "total_receipts": 161752717,
+   "itemised_donations": 29931769,
+   "text": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat."
+  },
   "about_donations": "As declared to the AEC. Many donations go to parties, so a low seat figure does not mean no money was raised. Named donors are shown only above $16,900.",
   "sources": "AEC 2025 results via Plain Politics; AEC boundaries March 2025; AEC Transparency Register; Parliament of Australia. Downloaded 25 Dec 2026. Not an official AEC product."
  },
@@ -918,7 +968,12 @@
   },
   "donations_2026_by_election": null,
   "mp_annual_returns": null,
-  "party_money_2024_25": "Liberal and LNP, all branches: $205,442,684 total receipts, including $32,705,191 itemised as donations. Includes money moved between branches. Not specific to this seat.",
+  "party_money_2024_25": {
+   "party": "Liberal and LNP",
+   "total_receipts": 205442684,
+   "itemised_donations": 32705191,
+   "text": "Liberal and LNP, all branches: $205,442,684 total receipts, including $32,705,191 itemised as donations. Includes money moved between branches. Not specific to this seat."
+  },
   "about_donations": "As declared to the AEC. Many donations go to parties, so a low seat figure does not mean no money was raised. Named donors are shown only above $16,900.",
   "sources": "AEC 2025 results via Plain Politics; AEC boundaries March 2025; AEC Transparency Register; Parliament of Australia. Downloaded 25 Dec 2026. Not an official AEC product."
  },
@@ -1009,7 +1064,12 @@
   },
   "donations_2026_by_election": null,
   "mp_annual_returns": null,
-  "party_money_2024_25": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat.",
+  "party_money_2024_25": {
+   "party": "Labor",
+   "total_receipts": 161752717,
+   "itemised_donations": 29931769,
+   "text": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat."
+  },
   "about_donations": "As declared to the AEC. Many donations go to parties, so a low seat figure does not mean no money was raised. Named donors are shown only above $16,900.",
   "sources": "AEC 2025 results via Plain Politics; AEC boundaries March 2025; AEC Transparency Register; Parliament of Australia. Downloaded 25 Dec 2026. Not an official AEC product."
  },
@@ -1091,7 +1151,12 @@
   },
   "donations_2026_by_election": null,
   "mp_annual_returns": null,
-  "party_money_2024_25": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat.",
+  "party_money_2024_25": {
+   "party": "Labor",
+   "total_receipts": 161752717,
+   "itemised_donations": 29931769,
+   "text": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat."
+  },
   "about_donations": "As declared to the AEC. Many donations go to parties, so a low seat figure does not mean no money was raised. Named donors are shown only above $16,900.",
   "sources": "AEC 2025 results via Plain Politics; AEC boundaries March 2025; AEC Transparency Register; Parliament of Australia. Downloaded 25 Dec 2026. Not an official AEC product."
  },
@@ -1170,7 +1235,12 @@
     "donors": 0
    }
   },
-  "party_money_2024_25": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat.",
+  "party_money_2024_25": {
+   "party": "Labor",
+   "total_receipts": 161752717,
+   "itemised_donations": 29931769,
+   "text": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat."
+  },
   "about_donations": "As declared to the AEC. Many donations go to parties, so a low seat figure does not mean no money was raised. Named donors are shown only above $16,900.",
   "sources": "AEC 2025 results via Plain Politics; AEC boundaries March 2025; AEC Transparency Register; Parliament of Australia. Downloaded 25 Dec 2026. Not an official AEC product."
  },
@@ -1241,7 +1311,12 @@
   },
   "donations_2026_by_election": null,
   "mp_annual_returns": null,
-  "party_money_2024_25": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat.",
+  "party_money_2024_25": {
+   "party": "Labor",
+   "total_receipts": 161752717,
+   "itemised_donations": 29931769,
+   "text": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat."
+  },
   "about_donations": "As declared to the AEC. Many donations go to parties, so a low seat figure does not mean no money was raised. Named donors are shown only above $16,900.",
   "sources": "AEC 2025 results via Plain Politics; AEC boundaries March 2025; AEC Transparency Register; Parliament of Australia. Downloaded 25 Dec 2026. Not an official AEC product."
  },
@@ -1317,7 +1392,12 @@
   },
   "donations_2026_by_election": null,
   "mp_annual_returns": null,
-  "party_money_2024_25": "Liberal and LNP, all branches: $205,442,684 total receipts, including $32,705,191 itemised as donations. Includes money moved between branches. Not specific to this seat.",
+  "party_money_2024_25": {
+   "party": "Liberal and LNP",
+   "total_receipts": 205442684,
+   "itemised_donations": 32705191,
+   "text": "Liberal and LNP, all branches: $205,442,684 total receipts, including $32,705,191 itemised as donations. Includes money moved between branches. Not specific to this seat."
+  },
   "about_donations": "As declared to the AEC. Many donations go to parties, so a low seat figure does not mean no money was raised. Named donors are shown only above $16,900.",
   "sources": "AEC 2025 results via Plain Politics; AEC boundaries March 2025; AEC Transparency Register; Parliament of Australia. Downloaded 25 Dec 2026. Not an official AEC product."
  },
@@ -1394,7 +1474,12 @@
   },
   "donations_2026_by_election": null,
   "mp_annual_returns": null,
-  "party_money_2024_25": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat.",
+  "party_money_2024_25": {
+   "party": "Labor",
+   "total_receipts": 161752717,
+   "itemised_donations": 29931769,
+   "text": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat."
+  },
   "about_donations": "As declared to the AEC. Many donations go to parties, so a low seat figure does not mean no money was raised. Named donors are shown only above $16,900.",
   "sources": "AEC 2025 results via Plain Politics; AEC boundaries March 2025; AEC Transparency Register; Parliament of Australia. Downloaded 25 Dec 2026. Not an official AEC product."
  },
@@ -1551,7 +1636,12 @@
   },
   "donations_2026_by_election": null,
   "mp_annual_returns": null,
-  "party_money_2024_25": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat.",
+  "party_money_2024_25": {
+   "party": "Labor",
+   "total_receipts": 161752717,
+   "itemised_donations": 29931769,
+   "text": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat."
+  },
   "about_donations": "As declared to the AEC. Many donations go to parties, so a low seat figure does not mean no money was raised. Named donors are shown only above $16,900.",
   "sources": "AEC 2025 results via Plain Politics; AEC boundaries March 2025; AEC Transparency Register; Parliament of Australia. Downloaded 25 Dec 2026. Not an official AEC product."
  },
@@ -1638,7 +1728,12 @@
   },
   "donations_2026_by_election": null,
   "mp_annual_returns": null,
-  "party_money_2024_25": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat.",
+  "party_money_2024_25": {
+   "party": "Labor",
+   "total_receipts": 161752717,
+   "itemised_donations": 29931769,
+   "text": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat."
+  },
   "about_donations": "As declared to the AEC. Many donations go to parties, so a low seat figure does not mean no money was raised. Named donors are shown only above $16,900.",
   "sources": "AEC 2025 results via Plain Politics; AEC boundaries March 2025; AEC Transparency Register; Parliament of Australia. Downloaded 25 Dec 2026. Not an official AEC product."
  },
@@ -1725,7 +1820,12 @@
   },
   "donations_2026_by_election": null,
   "mp_annual_returns": null,
-  "party_money_2024_25": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat.",
+  "party_money_2024_25": {
+   "party": "Labor",
+   "total_receipts": 161752717,
+   "itemised_donations": 29931769,
+   "text": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat."
+  },
   "about_donations": "As declared to the AEC. Many donations go to parties, so a low seat figure does not mean no money was raised. Named donors are shown only above $16,900.",
   "sources": "AEC 2025 results via Plain Politics; AEC boundaries March 2025; AEC Transparency Register; Parliament of Australia. Downloaded 25 Dec 2026. Not an official AEC product."
  },
@@ -1794,7 +1894,12 @@
   },
   "donations_2026_by_election": null,
   "mp_annual_returns": null,
-  "party_money_2024_25": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat.",
+  "party_money_2024_25": {
+   "party": "Labor",
+   "total_receipts": 161752717,
+   "itemised_donations": 29931769,
+   "text": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat."
+  },
   "about_donations": "As declared to the AEC. Many donations go to parties, so a low seat figure does not mean no money was raised. Named donors are shown only above $16,900.",
   "sources": "AEC 2025 results via Plain Politics; AEC boundaries March 2025; AEC Transparency Register; Parliament of Australia. Downloaded 25 Dec 2026. Not an official AEC product."
  },
@@ -1863,7 +1968,12 @@
   },
   "donations_2026_by_election": null,
   "mp_annual_returns": null,
-  "party_money_2024_25": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat.",
+  "party_money_2024_25": {
+   "party": "Labor",
+   "total_receipts": 161752717,
+   "itemised_donations": 29931769,
+   "text": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat."
+  },
   "about_donations": "As declared to the AEC. Many donations go to parties, so a low seat figure does not mean no money was raised. Named donors are shown only above $16,900.",
   "sources": "AEC 2025 results via Plain Politics; AEC boundaries March 2025; AEC Transparency Register; Parliament of Australia. Downloaded 25 Dec 2026. Not an official AEC product."
  },
@@ -2080,7 +2190,12 @@
   },
   "donations_2026_by_election": null,
   "mp_annual_returns": null,
-  "party_money_2024_25": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat.",
+  "party_money_2024_25": {
+   "party": "Labor",
+   "total_receipts": 161752717,
+   "itemised_donations": 29931769,
+   "text": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat."
+  },
   "about_donations": "As declared to the AEC. Many donations go to parties, so a low seat figure does not mean no money was raised. Named donors are shown only above $16,900.",
   "sources": "AEC 2025 results via Plain Politics; AEC boundaries March 2025; AEC Transparency Register; Parliament of Australia. Downloaded 25 Dec 2026. Not an official AEC product."
  },
@@ -2162,7 +2277,12 @@
     "donors": 0
    }
   },
-  "party_money_2024_25": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat.",
+  "party_money_2024_25": {
+   "party": "Labor",
+   "total_receipts": 161752717,
+   "itemised_donations": 29931769,
+   "text": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat."
+  },
   "about_donations": "As declared to the AEC. Many donations go to parties, so a low seat figure does not mean no money was raised. Named donors are shown only above $16,900.",
   "sources": "AEC 2025 results via Plain Politics; AEC boundaries March 2025; AEC Transparency Register; Parliament of Australia. Downloaded 25 Dec 2026. Not an official AEC product."
  },
@@ -2231,7 +2351,12 @@
     "donors": 1
    }
   },
-  "party_money_2024_25": "Liberal and LNP, all branches: $205,442,684 total receipts, including $32,705,191 itemised as donations. Includes money moved between branches. Not specific to this seat.",
+  "party_money_2024_25": {
+   "party": "Liberal and LNP",
+   "total_receipts": 205442684,
+   "itemised_donations": 32705191,
+   "text": "Liberal and LNP, all branches: $205,442,684 total receipts, including $32,705,191 itemised as donations. Includes money moved between branches. Not specific to this seat."
+  },
   "about_donations": "As declared to the AEC. Many donations go to parties, so a low seat figure does not mean no money was raised. Named donors are shown only above $16,900.",
   "sources": "AEC 2025 results via Plain Politics; AEC boundaries March 2025; AEC Transparency Register; Parliament of Australia. Downloaded 25 Dec 2026. Not an official AEC product."
  },
@@ -2308,7 +2433,12 @@
   },
   "donations_2026_by_election": null,
   "mp_annual_returns": null,
-  "party_money_2024_25": "Liberal and LNP, all branches: $205,442,684 total receipts, including $32,705,191 itemised as donations. Includes money moved between branches. Not specific to this seat.",
+  "party_money_2024_25": {
+   "party": "Liberal and LNP",
+   "total_receipts": 205442684,
+   "itemised_donations": 32705191,
+   "text": "Liberal and LNP, all branches: $205,442,684 total receipts, including $32,705,191 itemised as donations. Includes money moved between branches. Not specific to this seat."
+  },
   "about_donations": "As declared to the AEC. Many donations go to parties, so a low seat figure does not mean no money was raised. Named donors are shown only above $16,900.",
   "sources": "AEC 2025 results via Plain Politics; AEC boundaries March 2025; AEC Transparency Register; Parliament of Australia. Downloaded 25 Dec 2026. Not an official AEC product."
  },
@@ -2406,7 +2536,12 @@
   },
   "donations_2026_by_election": null,
   "mp_annual_returns": null,
-  "party_money_2024_25": "Liberal and LNP, all branches: $205,442,684 total receipts, including $32,705,191 itemised as donations. Includes money moved between branches. Not specific to this seat.",
+  "party_money_2024_25": {
+   "party": "Liberal and LNP",
+   "total_receipts": 205442684,
+   "itemised_donations": 32705191,
+   "text": "Liberal and LNP, all branches: $205,442,684 total receipts, including $32,705,191 itemised as donations. Includes money moved between branches. Not specific to this seat."
+  },
   "about_donations": "As declared to the AEC. Many donations go to parties, so a low seat figure does not mean no money was raised. Named donors are shown only above $16,900.",
   "sources": "AEC 2025 results via Plain Politics; AEC boundaries March 2025; AEC Transparency Register; Parliament of Australia. Downloaded 25 Dec 2026. Not an official AEC product."
  },
@@ -2487,7 +2622,12 @@
   },
   "donations_2026_by_election": null,
   "mp_annual_returns": null,
-  "party_money_2024_25": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat.",
+  "party_money_2024_25": {
+   "party": "Labor",
+   "total_receipts": 161752717,
+   "itemised_donations": 29931769,
+   "text": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat."
+  },
   "about_donations": "As declared to the AEC. Many donations go to parties, so a low seat figure does not mean no money was raised. Named donors are shown only above $16,900.",
   "sources": "AEC 2025 results via Plain Politics; AEC boundaries March 2025; AEC Transparency Register; Parliament of Australia. Downloaded 25 Dec 2026. Not an official AEC product."
  },
@@ -2563,7 +2703,12 @@
   },
   "donations_2026_by_election": null,
   "mp_annual_returns": null,
-  "party_money_2024_25": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat.",
+  "party_money_2024_25": {
+   "party": "Labor",
+   "total_receipts": 161752717,
+   "itemised_donations": 29931769,
+   "text": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat."
+  },
   "about_donations": "As declared to the AEC. Many donations go to parties, so a low seat figure does not mean no money was raised. Named donors are shown only above $16,900.",
   "sources": "AEC 2025 results via Plain Politics; AEC boundaries March 2025; AEC Transparency Register; Parliament of Australia. Downloaded 25 Dec 2026. Not an official AEC product."
  },
@@ -2720,7 +2865,12 @@
   },
   "donations_2026_by_election": null,
   "mp_annual_returns": null,
-  "party_money_2024_25": "Liberal and LNP, all branches: $205,442,684 total receipts, including $32,705,191 itemised as donations. Includes money moved between branches. Not specific to this seat.",
+  "party_money_2024_25": {
+   "party": "Liberal and LNP",
+   "total_receipts": 205442684,
+   "itemised_donations": 32705191,
+   "text": "Liberal and LNP, all branches: $205,442,684 total receipts, including $32,705,191 itemised as donations. Includes money moved between branches. Not specific to this seat."
+  },
   "about_donations": "As declared to the AEC. Many donations go to parties, so a low seat figure does not mean no money was raised. Named donors are shown only above $16,900.",
   "sources": "AEC 2025 results via Plain Politics; AEC boundaries March 2025; AEC Transparency Register; Parliament of Australia. Downloaded 25 Dec 2026. Not an official AEC product."
  },
@@ -2784,7 +2934,12 @@
   },
   "donations_2026_by_election": null,
   "mp_annual_returns": null,
-  "party_money_2024_25": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat.",
+  "party_money_2024_25": {
+   "party": "Labor",
+   "total_receipts": 161752717,
+   "itemised_donations": 29931769,
+   "text": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat."
+  },
   "about_donations": "As declared to the AEC. Many donations go to parties, so a low seat figure does not mean no money was raised. Named donors are shown only above $16,900.",
   "sources": "AEC 2025 results via Plain Politics; AEC boundaries March 2025; AEC Transparency Register; Parliament of Australia. Downloaded 25 Dec 2026. Not an official AEC product."
  },
@@ -2877,7 +3032,12 @@
   },
   "donations_2026_by_election": null,
   "mp_annual_returns": null,
-  "party_money_2024_25": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat.",
+  "party_money_2024_25": {
+   "party": "Labor",
+   "total_receipts": 161752717,
+   "itemised_donations": 29931769,
+   "text": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat."
+  },
   "about_donations": "As declared to the AEC. Many donations go to parties, so a low seat figure does not mean no money was raised. Named donors are shown only above $16,900.",
   "sources": "AEC 2025 results via Plain Politics; AEC boundaries March 2025; AEC Transparency Register; Parliament of Australia. Downloaded 25 Dec 2026. Not an official AEC product."
  },
@@ -2948,7 +3108,12 @@
   },
   "donations_2026_by_election": null,
   "mp_annual_returns": null,
-  "party_money_2024_25": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat.",
+  "party_money_2024_25": {
+   "party": "Labor",
+   "total_receipts": 161752717,
+   "itemised_donations": 29931769,
+   "text": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat."
+  },
   "about_donations": "As declared to the AEC. Many donations go to parties, so a low seat figure does not mean no money was raised. Named donors are shown only above $16,900.",
   "sources": "AEC 2025 results via Plain Politics; AEC boundaries March 2025; AEC Transparency Register; Parliament of Australia. Downloaded 25 Dec 2026. Not an official AEC product."
  },
@@ -3040,7 +3205,12 @@
     "donors": 10
    }
   },
-  "party_money_2024_25": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat.",
+  "party_money_2024_25": {
+   "party": "Labor",
+   "total_receipts": 161752717,
+   "itemised_donations": 29931769,
+   "text": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat."
+  },
   "about_donations": "As declared to the AEC. Many donations go to parties, so a low seat figure does not mean no money was raised. Named donors are shown only above $16,900.",
   "sources": "AEC 2025 results via Plain Politics; AEC boundaries March 2025; AEC Transparency Register; Parliament of Australia. Downloaded 25 Dec 2026. Not an official AEC product."
  },
@@ -3159,7 +3329,12 @@
   },
   "donations_2026_by_election": null,
   "mp_annual_returns": null,
-  "party_money_2024_25": "Nationals, all branches: $14,317,181 total receipts, including $1,400,024 itemised as donations. Includes money moved between branches. Not specific to this seat.",
+  "party_money_2024_25": {
+   "party": "Nationals",
+   "total_receipts": 14317181,
+   "itemised_donations": 1400024,
+   "text": "Nationals, all branches: $14,317,181 total receipts, including $1,400,024 itemised as donations. Includes money moved between branches. Not specific to this seat."
+  },
   "about_donations": "As declared to the AEC. Many donations go to parties, so a low seat figure does not mean no money was raised. Named donors are shown only above $16,900.",
   "sources": "AEC 2025 results via Plain Politics; AEC boundaries March 2025; AEC Transparency Register; Parliament of Australia. Downloaded 25 Dec 2026. Not an official AEC product."
  },
@@ -3223,7 +3398,12 @@
   },
   "donations_2026_by_election": null,
   "mp_annual_returns": null,
-  "party_money_2024_25": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat.",
+  "party_money_2024_25": {
+   "party": "Labor",
+   "total_receipts": 161752717,
+   "itemised_donations": 29931769,
+   "text": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat."
+  },
   "about_donations": "As declared to the AEC. Many donations go to parties, so a low seat figure does not mean no money was raised. Named donors are shown only above $16,900.",
   "sources": "AEC 2025 results via Plain Politics; AEC boundaries March 2025; AEC Transparency Register; Parliament of Australia. Downloaded 25 Dec 2026. Not an official AEC product."
  },
@@ -3399,7 +3579,12 @@
   },
   "donations_2026_by_election": null,
   "mp_annual_returns": null,
-  "party_money_2024_25": "Liberal and LNP, all branches: $205,442,684 total receipts, including $32,705,191 itemised as donations. Includes money moved between branches. Not specific to this seat.",
+  "party_money_2024_25": {
+   "party": "Liberal and LNP",
+   "total_receipts": 205442684,
+   "itemised_donations": 32705191,
+   "text": "Liberal and LNP, all branches: $205,442,684 total receipts, including $32,705,191 itemised as donations. Includes money moved between branches. Not specific to this seat."
+  },
   "about_donations": "As declared to the AEC. Many donations go to parties, so a low seat figure does not mean no money was raised. Named donors are shown only above $16,900.",
   "sources": "AEC 2025 results via Plain Politics; AEC boundaries March 2025; AEC Transparency Register; Parliament of Australia. Downloaded 25 Dec 2026. Not an official AEC product."
  },
@@ -3492,7 +3677,12 @@
   },
   "donations_2026_by_election": null,
   "mp_annual_returns": null,
-  "party_money_2024_25": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat.",
+  "party_money_2024_25": {
+   "party": "Labor",
+   "total_receipts": 161752717,
+   "itemised_donations": 29931769,
+   "text": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat."
+  },
   "about_donations": "As declared to the AEC. Many donations go to parties, so a low seat figure does not mean no money was raised. Named donors are shown only above $16,900.",
   "sources": "AEC 2025 results via Plain Politics; AEC boundaries March 2025; AEC Transparency Register; Parliament of Australia. Downloaded 25 Dec 2026. Not an official AEC product."
  },
@@ -3600,7 +3790,12 @@
   },
   "donations_2026_by_election": null,
   "mp_annual_returns": null,
-  "party_money_2024_25": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat.",
+  "party_money_2024_25": {
+   "party": "Labor",
+   "total_receipts": 161752717,
+   "itemised_donations": 29931769,
+   "text": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat."
+  },
   "about_donations": "As declared to the AEC. Many donations go to parties, so a low seat figure does not mean no money was raised. Named donors are shown only above $16,900.",
   "sources": "AEC 2025 results via Plain Politics; AEC boundaries March 2025; AEC Transparency Register; Parliament of Australia. Downloaded 25 Dec 2026. Not an official AEC product."
  },
@@ -3681,7 +3876,12 @@
   },
   "donations_2026_by_election": null,
   "mp_annual_returns": null,
-  "party_money_2024_25": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat.",
+  "party_money_2024_25": {
+   "party": "Labor",
+   "total_receipts": 161752717,
+   "itemised_donations": 29931769,
+   "text": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat."
+  },
   "about_donations": "As declared to the AEC. Many donations go to parties, so a low seat figure does not mean no money was raised. Named donors are shown only above $16,900.",
   "sources": "AEC 2025 results via Plain Politics; AEC boundaries March 2025; AEC Transparency Register; Parliament of Australia. Downloaded 25 Dec 2026. Not an official AEC product."
  },
@@ -3755,7 +3955,12 @@
   },
   "donations_2026_by_election": null,
   "mp_annual_returns": null,
-  "party_money_2024_25": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat.",
+  "party_money_2024_25": {
+   "party": "Labor",
+   "total_receipts": 161752717,
+   "itemised_donations": 29931769,
+   "text": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat."
+  },
   "about_donations": "As declared to the AEC. Many donations go to parties, so a low seat figure does not mean no money was raised. Named donors are shown only above $16,900.",
   "sources": "AEC 2025 results via Plain Politics; AEC boundaries March 2025; AEC Transparency Register; Parliament of Australia. Downloaded 25 Dec 2026. Not an official AEC product."
  },
@@ -3853,7 +4058,12 @@
   },
   "donations_2026_by_election": null,
   "mp_annual_returns": null,
-  "party_money_2024_25": "Liberal and LNP, all branches: $205,442,684 total receipts, including $32,705,191 itemised as donations. Includes money moved between branches. Not specific to this seat.",
+  "party_money_2024_25": {
+   "party": "Liberal and LNP",
+   "total_receipts": 205442684,
+   "itemised_donations": 32705191,
+   "text": "Liberal and LNP, all branches: $205,442,684 total receipts, including $32,705,191 itemised as donations. Includes money moved between branches. Not specific to this seat."
+  },
   "about_donations": "As declared to the AEC. Many donations go to parties, so a low seat figure does not mean no money was raised. Named donors are shown only above $16,900.",
   "sources": "AEC 2025 results via Plain Politics; AEC boundaries March 2025; AEC Transparency Register; Parliament of Australia. Downloaded 25 Dec 2026. Not an official AEC product."
  },
@@ -3935,7 +4145,12 @@
   },
   "donations_2026_by_election": null,
   "mp_annual_returns": null,
-  "party_money_2024_25": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat.",
+  "party_money_2024_25": {
+   "party": "Labor",
+   "total_receipts": 161752717,
+   "itemised_donations": 29931769,
+   "text": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat."
+  },
   "about_donations": "As declared to the AEC. Many donations go to parties, so a low seat figure does not mean no money was raised. Named donors are shown only above $16,900.",
   "sources": "AEC 2025 results via Plain Politics; AEC boundaries March 2025; AEC Transparency Register; Parliament of Australia. Downloaded 25 Dec 2026. Not an official AEC product."
  },
@@ -4027,7 +4242,12 @@
   },
   "donations_2026_by_election": null,
   "mp_annual_returns": null,
-  "party_money_2024_25": "Liberal and LNP, all branches: $205,442,684 total receipts, including $32,705,191 itemised as donations. Includes money moved between branches. Not specific to this seat.",
+  "party_money_2024_25": {
+   "party": "Liberal and LNP",
+   "total_receipts": 205442684,
+   "itemised_donations": 32705191,
+   "text": "Liberal and LNP, all branches: $205,442,684 total receipts, including $32,705,191 itemised as donations. Includes money moved between branches. Not specific to this seat."
+  },
   "about_donations": "As declared to the AEC. Many donations go to parties, so a low seat figure does not mean no money was raised. Named donors are shown only above $16,900.",
   "sources": "AEC 2025 results via Plain Politics; AEC boundaries March 2025; AEC Transparency Register; Parliament of Australia. Downloaded 25 Dec 2026. Not an official AEC product."
  },
@@ -4131,7 +4351,12 @@
   },
   "donations_2026_by_election": null,
   "mp_annual_returns": null,
-  "party_money_2024_25": "Liberal and LNP, all branches: $205,442,684 total receipts, including $32,705,191 itemised as donations. Includes money moved between branches. Not specific to this seat.",
+  "party_money_2024_25": {
+   "party": "Liberal and LNP",
+   "total_receipts": 205442684,
+   "itemised_donations": 32705191,
+   "text": "Liberal and LNP, all branches: $205,442,684 total receipts, including $32,705,191 itemised as donations. Includes money moved between branches. Not specific to this seat."
+  },
   "about_donations": "As declared to the AEC. Many donations go to parties, so a low seat figure does not mean no money was raised. Named donors are shown only above $16,900.",
   "sources": "AEC 2025 results via Plain Politics; AEC boundaries March 2025; AEC Transparency Register; Parliament of Australia. Downloaded 25 Dec 2026. Not an official AEC product."
  },
@@ -4269,7 +4494,12 @@
    ]
   },
   "mp_annual_returns": null,
-  "party_money_2024_25": "One Nation, all branches: $3,323,609 total receipts, including $152,000 itemised as donations. Includes money moved between branches. Not specific to this seat.",
+  "party_money_2024_25": {
+   "party": "One Nation",
+   "total_receipts": 3323609,
+   "itemised_donations": 152000,
+   "text": "One Nation, all branches: $3,323,609 total receipts, including $152,000 itemised as donations. Includes money moved between branches. Not specific to this seat."
+  },
   "about_donations": "As declared to the AEC. Many donations go to parties, so a low seat figure does not mean no money was raised. Named donors are shown only above $16,900.",
   "sources": "AEC 2025 results via Plain Politics; AEC boundaries March 2025; AEC Transparency Register; Parliament of Australia. Downloaded 25 Dec 2026. Not an official AEC product."
  },
@@ -4335,7 +4565,12 @@
     "donors": 0
    }
   },
-  "party_money_2024_25": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat.",
+  "party_money_2024_25": {
+   "party": "Labor",
+   "total_receipts": 161752717,
+   "itemised_donations": 29931769,
+   "text": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat."
+  },
   "about_donations": "As declared to the AEC. Many donations go to parties, so a low seat figure does not mean no money was raised. Named donors are shown only above $16,900.",
   "sources": "AEC 2025 results via Plain Politics; AEC boundaries March 2025; AEC Transparency Register; Parliament of Australia. Downloaded 25 Dec 2026. Not an official AEC product."
  },
@@ -4438,7 +4673,12 @@
   },
   "donations_2026_by_election": null,
   "mp_annual_returns": null,
-  "party_money_2024_25": "Liberal and LNP, all branches: $205,442,684 total receipts, including $32,705,191 itemised as donations. Includes money moved between branches. Not specific to this seat.",
+  "party_money_2024_25": {
+   "party": "Liberal and LNP",
+   "total_receipts": 205442684,
+   "itemised_donations": 32705191,
+   "text": "Liberal and LNP, all branches: $205,442,684 total receipts, including $32,705,191 itemised as donations. Includes money moved between branches. Not specific to this seat."
+  },
   "about_donations": "As declared to the AEC. Many donations go to parties, so a low seat figure does not mean no money was raised. Named donors are shown only above $16,900.",
   "sources": "AEC 2025 results via Plain Politics; AEC boundaries March 2025; AEC Transparency Register; Parliament of Australia. Downloaded 25 Dec 2026. Not an official AEC product."
  },
@@ -4531,7 +4771,12 @@
   },
   "donations_2026_by_election": null,
   "mp_annual_returns": null,
-  "party_money_2024_25": "Liberal and LNP, all branches: $205,442,684 total receipts, including $32,705,191 itemised as donations. Includes money moved between branches. Not specific to this seat.",
+  "party_money_2024_25": {
+   "party": "Liberal and LNP",
+   "total_receipts": 205442684,
+   "itemised_donations": 32705191,
+   "text": "Liberal and LNP, all branches: $205,442,684 total receipts, including $32,705,191 itemised as donations. Includes money moved between branches. Not specific to this seat."
+  },
   "about_donations": "As declared to the AEC. Many donations go to parties, so a low seat figure does not mean no money was raised. Named donors are shown only above $16,900.",
   "sources": "AEC 2025 results via Plain Politics; AEC boundaries March 2025; AEC Transparency Register; Parliament of Australia. Downloaded 25 Dec 2026. Not an official AEC product."
  },
@@ -4612,7 +4857,12 @@
   },
   "donations_2026_by_election": null,
   "mp_annual_returns": null,
-  "party_money_2024_25": "Liberal and LNP, all branches: $205,442,684 total receipts, including $32,705,191 itemised as donations. Includes money moved between branches. Not specific to this seat.",
+  "party_money_2024_25": {
+   "party": "Liberal and LNP",
+   "total_receipts": 205442684,
+   "itemised_donations": 32705191,
+   "text": "Liberal and LNP, all branches: $205,442,684 total receipts, including $32,705,191 itemised as donations. Includes money moved between branches. Not specific to this seat."
+  },
   "about_donations": "As declared to the AEC. Many donations go to parties, so a low seat figure does not mean no money was raised. Named donors are shown only above $16,900.",
   "sources": "AEC 2025 results via Plain Politics; AEC boundaries March 2025; AEC Transparency Register; Parliament of Australia. Downloaded 25 Dec 2026. Not an official AEC product."
  },
@@ -4693,7 +4943,12 @@
   },
   "donations_2026_by_election": null,
   "mp_annual_returns": null,
-  "party_money_2024_25": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat.",
+  "party_money_2024_25": {
+   "party": "Labor",
+   "total_receipts": 161752717,
+   "itemised_donations": 29931769,
+   "text": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat."
+  },
   "about_donations": "As declared to the AEC. Many donations go to parties, so a low seat figure does not mean no money was raised. Named donors are shown only above $16,900.",
   "sources": "AEC 2025 results via Plain Politics; AEC boundaries March 2025; AEC Transparency Register; Parliament of Australia. Downloaded 25 Dec 2026. Not an official AEC product."
  },
@@ -4802,7 +5057,12 @@
   },
   "donations_2026_by_election": null,
   "mp_annual_returns": null,
-  "party_money_2024_25": "Liberal and LNP, all branches: $205,442,684 total receipts, including $32,705,191 itemised as donations. Includes money moved between branches. Not specific to this seat.",
+  "party_money_2024_25": {
+   "party": "Liberal and LNP",
+   "total_receipts": 205442684,
+   "itemised_donations": 32705191,
+   "text": "Liberal and LNP, all branches: $205,442,684 total receipts, including $32,705,191 itemised as donations. Includes money moved between branches. Not specific to this seat."
+  },
   "about_donations": "As declared to the AEC. Many donations go to parties, so a low seat figure does not mean no money was raised. Named donors are shown only above $16,900.",
   "sources": "AEC 2025 results via Plain Politics; AEC boundaries March 2025; AEC Transparency Register; Parliament of Australia. Downloaded 25 Dec 2026. Not an official AEC product."
  },
@@ -4972,7 +5232,12 @@
   },
   "donations_2026_by_election": null,
   "mp_annual_returns": null,
-  "party_money_2024_25": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat.",
+  "party_money_2024_25": {
+   "party": "Labor",
+   "total_receipts": 161752717,
+   "itemised_donations": 29931769,
+   "text": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat."
+  },
   "about_donations": "As declared to the AEC. Many donations go to parties, so a low seat figure does not mean no money was raised. Named donors are shown only above $16,900.",
   "sources": "AEC 2025 results via Plain Politics; AEC boundaries March 2025; AEC Transparency Register; Parliament of Australia. Downloaded 25 Dec 2026. Not an official AEC product."
  },
@@ -5036,7 +5301,12 @@
   },
   "donations_2026_by_election": null,
   "mp_annual_returns": null,
-  "party_money_2024_25": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat.",
+  "party_money_2024_25": {
+   "party": "Labor",
+   "total_receipts": 161752717,
+   "itemised_donations": 29931769,
+   "text": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat."
+  },
   "about_donations": "As declared to the AEC. Many donations go to parties, so a low seat figure does not mean no money was raised. Named donors are shown only above $16,900.",
   "sources": "AEC 2025 results via Plain Politics; AEC boundaries March 2025; AEC Transparency Register; Parliament of Australia. Downloaded 25 Dec 2026. Not an official AEC product."
  },
@@ -5128,7 +5398,12 @@
   },
   "donations_2026_by_election": null,
   "mp_annual_returns": null,
-  "party_money_2024_25": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat.",
+  "party_money_2024_25": {
+   "party": "Labor",
+   "total_receipts": 161752717,
+   "itemised_donations": 29931769,
+   "text": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat."
+  },
   "about_donations": "As declared to the AEC. Many donations go to parties, so a low seat figure does not mean no money was raised. Named donors are shown only above $16,900.",
   "sources": "AEC 2025 results via Plain Politics; AEC boundaries March 2025; AEC Transparency Register; Parliament of Australia. Downloaded 25 Dec 2026. Not an official AEC product."
  },
@@ -5187,7 +5462,12 @@
   },
   "donations_2026_by_election": null,
   "mp_annual_returns": null,
-  "party_money_2024_25": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat.",
+  "party_money_2024_25": {
+   "party": "Labor",
+   "total_receipts": 161752717,
+   "itemised_donations": 29931769,
+   "text": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat."
+  },
   "about_donations": "As declared to the AEC. Many donations go to parties, so a low seat figure does not mean no money was raised. Named donors are shown only above $16,900.",
   "sources": "AEC 2025 results via Plain Politics; AEC boundaries March 2025; AEC Transparency Register; Parliament of Australia. Downloaded 25 Dec 2026. Not an official AEC product."
  },
@@ -5285,7 +5565,12 @@
   },
   "donations_2026_by_election": null,
   "mp_annual_returns": null,
-  "party_money_2024_25": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat.",
+  "party_money_2024_25": {
+   "party": "Labor",
+   "total_receipts": 161752717,
+   "itemised_donations": 29931769,
+   "text": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat."
+  },
   "about_donations": "As declared to the AEC. Many donations go to parties, so a low seat figure does not mean no money was raised. Named donors are shown only above $16,900.",
   "sources": "AEC 2025 results via Plain Politics; AEC boundaries March 2025; AEC Transparency Register; Parliament of Australia. Downloaded 25 Dec 2026. Not an official AEC product."
  },
@@ -5344,7 +5629,12 @@
   },
   "donations_2026_by_election": null,
   "mp_annual_returns": null,
-  "party_money_2024_25": "Nationals, all branches: $14,317,181 total receipts, including $1,400,024 itemised as donations. Includes money moved between branches. Not specific to this seat.",
+  "party_money_2024_25": {
+   "party": "Nationals",
+   "total_receipts": 14317181,
+   "itemised_donations": 1400024,
+   "text": "Nationals, all branches: $14,317,181 total receipts, including $1,400,024 itemised as donations. Includes money moved between branches. Not specific to this seat."
+  },
   "about_donations": "As declared to the AEC. Many donations go to parties, so a low seat figure does not mean no money was raised. Named donors are shown only above $16,900.",
   "sources": "AEC 2025 results via Plain Politics; AEC boundaries March 2025; AEC Transparency Register; Parliament of Australia. Downloaded 25 Dec 2026. Not an official AEC product."
  },
@@ -5442,7 +5732,12 @@
   },
   "donations_2026_by_election": null,
   "mp_annual_returns": null,
-  "party_money_2024_25": "Liberal and LNP, all branches: $205,442,684 total receipts, including $32,705,191 itemised as donations. Includes money moved between branches. Not specific to this seat.",
+  "party_money_2024_25": {
+   "party": "Liberal and LNP",
+   "total_receipts": 205442684,
+   "itemised_donations": 32705191,
+   "text": "Liberal and LNP, all branches: $205,442,684 total receipts, including $32,705,191 itemised as donations. Includes money moved between branches. Not specific to this seat."
+  },
   "about_donations": "As declared to the AEC. Many donations go to parties, so a low seat figure does not mean no money was raised. Named donors are shown only above $16,900.",
   "sources": "AEC 2025 results via Plain Politics; AEC boundaries March 2025; AEC Transparency Register; Parliament of Australia. Downloaded 25 Dec 2026. Not an official AEC product."
  },
@@ -5511,7 +5806,12 @@
   },
   "donations_2026_by_election": null,
   "mp_annual_returns": null,
-  "party_money_2024_25": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat.",
+  "party_money_2024_25": {
+   "party": "Labor",
+   "total_receipts": 161752717,
+   "itemised_donations": 29931769,
+   "text": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat."
+  },
   "about_donations": "As declared to the AEC. Many donations go to parties, so a low seat figure does not mean no money was raised. Named donors are shown only above $16,900.",
   "sources": "AEC 2025 results via Plain Politics; AEC boundaries March 2025; AEC Transparency Register; Parliament of Australia. Downloaded 25 Dec 2026. Not an official AEC product."
  },
@@ -5575,7 +5875,12 @@
   },
   "donations_2026_by_election": null,
   "mp_annual_returns": null,
-  "party_money_2024_25": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat.",
+  "party_money_2024_25": {
+   "party": "Labor",
+   "total_receipts": 161752717,
+   "itemised_donations": 29931769,
+   "text": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat."
+  },
   "about_donations": "As declared to the AEC. Many donations go to parties, so a low seat figure does not mean no money was raised. Named donors are shown only above $16,900.",
   "sources": "AEC 2025 results via Plain Politics; AEC boundaries March 2025; AEC Transparency Register; Parliament of Australia. Downloaded 25 Dec 2026. Not an official AEC product."
  },
@@ -5644,7 +5949,12 @@
   },
   "donations_2026_by_election": null,
   "mp_annual_returns": null,
-  "party_money_2024_25": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat.",
+  "party_money_2024_25": {
+   "party": "Labor",
+   "total_receipts": 161752717,
+   "itemised_donations": 29931769,
+   "text": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat."
+  },
   "about_donations": "As declared to the AEC. Many donations go to parties, so a low seat figure does not mean no money was raised. Named donors are shown only above $16,900.",
   "sources": "AEC 2025 results via Plain Politics; AEC boundaries March 2025; AEC Transparency Register; Parliament of Australia. Downloaded 25 Dec 2026. Not an official AEC product."
  },
@@ -5737,7 +6047,12 @@
   },
   "donations_2026_by_election": null,
   "mp_annual_returns": null,
-  "party_money_2024_25": "Liberal and LNP, all branches: $205,442,684 total receipts, including $32,705,191 itemised as donations. Includes money moved between branches. Not specific to this seat.",
+  "party_money_2024_25": {
+   "party": "Liberal and LNP",
+   "total_receipts": 205442684,
+   "itemised_donations": 32705191,
+   "text": "Liberal and LNP, all branches: $205,442,684 total receipts, including $32,705,191 itemised as donations. Includes money moved between branches. Not specific to this seat."
+  },
   "about_donations": "As declared to the AEC. Many donations go to parties, so a low seat figure does not mean no money was raised. Named donors are shown only above $16,900.",
   "sources": "AEC 2025 results via Plain Politics; AEC boundaries March 2025; AEC Transparency Register; Parliament of Australia. Downloaded 25 Dec 2026. Not an official AEC product."
  },
@@ -5813,7 +6128,12 @@
   },
   "donations_2026_by_election": null,
   "mp_annual_returns": null,
-  "party_money_2024_25": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat.",
+  "party_money_2024_25": {
+   "party": "Labor",
+   "total_receipts": 161752717,
+   "itemised_donations": 29931769,
+   "text": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat."
+  },
   "about_donations": "As declared to the AEC. Many donations go to parties, so a low seat figure does not mean no money was raised. Named donors are shown only above $16,900.",
   "sources": "AEC 2025 results via Plain Politics; AEC boundaries March 2025; AEC Transparency Register; Parliament of Australia. Downloaded 25 Dec 2026. Not an official AEC product."
  },
@@ -5917,7 +6237,12 @@
   },
   "donations_2026_by_election": null,
   "mp_annual_returns": null,
-  "party_money_2024_25": "Liberal and LNP, all branches: $205,442,684 total receipts, including $32,705,191 itemised as donations. Includes money moved between branches. Not specific to this seat.",
+  "party_money_2024_25": {
+   "party": "Liberal and LNP",
+   "total_receipts": 205442684,
+   "itemised_donations": 32705191,
+   "text": "Liberal and LNP, all branches: $205,442,684 total receipts, including $32,705,191 itemised as donations. Includes money moved between branches. Not specific to this seat."
+  },
   "about_donations": "As declared to the AEC. Many donations go to parties, so a low seat figure does not mean no money was raised. Named donors are shown only above $16,900.",
   "sources": "AEC 2025 results via Plain Politics; AEC boundaries March 2025; AEC Transparency Register; Parliament of Australia. Downloaded 25 Dec 2026. Not an official AEC product."
  },
@@ -5993,7 +6318,12 @@
   },
   "donations_2026_by_election": null,
   "mp_annual_returns": null,
-  "party_money_2024_25": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat.",
+  "party_money_2024_25": {
+   "party": "Labor",
+   "total_receipts": 161752717,
+   "itemised_donations": 29931769,
+   "text": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat."
+  },
   "about_donations": "As declared to the AEC. Many donations go to parties, so a low seat figure does not mean no money was raised. Named donors are shown only above $16,900.",
   "sources": "AEC 2025 results via Plain Politics; AEC boundaries March 2025; AEC Transparency Register; Parliament of Australia. Downloaded 25 Dec 2026. Not an official AEC product."
  },
@@ -6069,7 +6399,12 @@
   },
   "donations_2026_by_election": null,
   "mp_annual_returns": null,
-  "party_money_2024_25": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat.",
+  "party_money_2024_25": {
+   "party": "Labor",
+   "total_receipts": 161752717,
+   "itemised_donations": 29931769,
+   "text": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat."
+  },
   "about_donations": "As declared to the AEC. Many donations go to parties, so a low seat figure does not mean no money was raised. Named donors are shown only above $16,900.",
   "sources": "AEC 2025 results via Plain Politics; AEC boundaries March 2025; AEC Transparency Register; Parliament of Australia. Downloaded 25 Dec 2026. Not an official AEC product."
  },
@@ -6150,7 +6485,12 @@
   },
   "donations_2026_by_election": null,
   "mp_annual_returns": null,
-  "party_money_2024_25": "Liberal and LNP, all branches: $205,442,684 total receipts, including $32,705,191 itemised as donations. Includes money moved between branches. Not specific to this seat.",
+  "party_money_2024_25": {
+   "party": "Liberal and LNP",
+   "total_receipts": 205442684,
+   "itemised_donations": 32705191,
+   "text": "Liberal and LNP, all branches: $205,442,684 total receipts, including $32,705,191 itemised as donations. Includes money moved between branches. Not specific to this seat."
+  },
   "about_donations": "As declared to the AEC. Many donations go to parties, so a low seat figure does not mean no money was raised. Named donors are shown only above $16,900.",
   "sources": "AEC 2025 results via Plain Politics; AEC boundaries March 2025; AEC Transparency Register; Parliament of Australia. Downloaded 25 Dec 2026. Not an official AEC product."
  },
@@ -6242,7 +6582,12 @@
   },
   "donations_2026_by_election": null,
   "mp_annual_returns": null,
-  "party_money_2024_25": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat.",
+  "party_money_2024_25": {
+   "party": "Labor",
+   "total_receipts": 161752717,
+   "itemised_donations": 29931769,
+   "text": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat."
+  },
   "about_donations": "As declared to the AEC. Many donations go to parties, so a low seat figure does not mean no money was raised. Named donors are shown only above $16,900.",
   "sources": "AEC 2025 results via Plain Politics; AEC boundaries March 2025; AEC Transparency Register; Parliament of Australia. Downloaded 25 Dec 2026. Not an official AEC product."
  },
@@ -6318,7 +6663,12 @@
   },
   "donations_2026_by_election": null,
   "mp_annual_returns": null,
-  "party_money_2024_25": "Liberal and LNP, all branches: $205,442,684 total receipts, including $32,705,191 itemised as donations. Includes money moved between branches. Not specific to this seat.",
+  "party_money_2024_25": {
+   "party": "Liberal and LNP",
+   "total_receipts": 205442684,
+   "itemised_donations": 32705191,
+   "text": "Liberal and LNP, all branches: $205,442,684 total receipts, including $32,705,191 itemised as donations. Includes money moved between branches. Not specific to this seat."
+  },
   "about_donations": "As declared to the AEC. Many donations go to parties, so a low seat figure does not mean no money was raised. Named donors are shown only above $16,900.",
   "sources": "AEC 2025 results via Plain Politics; AEC boundaries March 2025; AEC Transparency Register; Parliament of Australia. Downloaded 25 Dec 2026. Not an official AEC product."
  },
@@ -6382,7 +6732,12 @@
   },
   "donations_2026_by_election": null,
   "mp_annual_returns": null,
-  "party_money_2024_25": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat.",
+  "party_money_2024_25": {
+   "party": "Labor",
+   "total_receipts": 161752717,
+   "itemised_donations": 29931769,
+   "text": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat."
+  },
   "about_donations": "As declared to the AEC. Many donations go to parties, so a low seat figure does not mean no money was raised. Named donors are shown only above $16,900.",
   "sources": "AEC 2025 results via Plain Politics; AEC boundaries March 2025; AEC Transparency Register; Parliament of Australia. Downloaded 25 Dec 2026. Not an official AEC product."
  },
@@ -6446,7 +6801,12 @@
   },
   "donations_2026_by_election": null,
   "mp_annual_returns": null,
-  "party_money_2024_25": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat.",
+  "party_money_2024_25": {
+   "party": "Labor",
+   "total_receipts": 161752717,
+   "itemised_donations": 29931769,
+   "text": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat."
+  },
   "about_donations": "As declared to the AEC. Many donations go to parties, so a low seat figure does not mean no money was raised. Named donors are shown only above $16,900.",
   "sources": "AEC 2025 results via Plain Politics; AEC boundaries March 2025; AEC Transparency Register; Parliament of Australia. Downloaded 25 Dec 2026. Not an official AEC product."
  },
@@ -6527,7 +6887,12 @@
   },
   "donations_2026_by_election": null,
   "mp_annual_returns": null,
-  "party_money_2024_25": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat.",
+  "party_money_2024_25": {
+   "party": "Labor",
+   "total_receipts": 161752717,
+   "itemised_donations": 29931769,
+   "text": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat."
+  },
   "about_donations": "As declared to the AEC. Many donations go to parties, so a low seat figure does not mean no money was raised. Named donors are shown only above $16,900.",
   "sources": "AEC 2025 results via Plain Politics; AEC boundaries March 2025; AEC Transparency Register; Parliament of Australia. Downloaded 25 Dec 2026. Not an official AEC product."
  },
@@ -6608,7 +6973,12 @@
   },
   "donations_2026_by_election": null,
   "mp_annual_returns": null,
-  "party_money_2024_25": "Liberal and LNP, all branches: $205,442,684 total receipts, including $32,705,191 itemised as donations. Includes money moved between branches. Not specific to this seat.",
+  "party_money_2024_25": {
+   "party": "Liberal and LNP",
+   "total_receipts": 205442684,
+   "itemised_donations": 32705191,
+   "text": "Liberal and LNP, all branches: $205,442,684 total receipts, including $32,705,191 itemised as donations. Includes money moved between branches. Not specific to this seat."
+  },
   "about_donations": "As declared to the AEC. Many donations go to parties, so a low seat figure does not mean no money was raised. Named donors are shown only above $16,900.",
   "sources": "AEC 2025 results via Plain Politics; AEC boundaries March 2025; AEC Transparency Register; Parliament of Australia. Downloaded 25 Dec 2026. Not an official AEC product."
  },
@@ -6700,7 +7070,12 @@
   },
   "donations_2026_by_election": null,
   "mp_annual_returns": null,
-  "party_money_2024_25": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat.",
+  "party_money_2024_25": {
+   "party": "Labor",
+   "total_receipts": 161752717,
+   "itemised_donations": 29931769,
+   "text": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat."
+  },
   "about_donations": "As declared to the AEC. Many donations go to parties, so a low seat figure does not mean no money was raised. Named donors are shown only above $16,900.",
   "sources": "AEC 2025 results via Plain Politics; AEC boundaries March 2025; AEC Transparency Register; Parliament of Australia. Downloaded 25 Dec 2026. Not an official AEC product."
  },
@@ -6879,7 +7254,12 @@
   },
   "donations_2026_by_election": null,
   "mp_annual_returns": null,
-  "party_money_2024_25": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat.",
+  "party_money_2024_25": {
+   "party": "Labor",
+   "total_receipts": 161752717,
+   "itemised_donations": 29931769,
+   "text": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat."
+  },
   "about_donations": "As declared to the AEC. Many donations go to parties, so a low seat figure does not mean no money was raised. Named donors are shown only above $16,900.",
   "sources": "AEC 2025 results via Plain Politics; AEC boundaries March 2025; AEC Transparency Register; Parliament of Australia. Downloaded 25 Dec 2026. Not an official AEC product."
  },
@@ -6950,7 +7330,12 @@
   },
   "donations_2026_by_election": null,
   "mp_annual_returns": null,
-  "party_money_2024_25": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat.",
+  "party_money_2024_25": {
+   "party": "Labor",
+   "total_receipts": 161752717,
+   "itemised_donations": 29931769,
+   "text": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat."
+  },
   "about_donations": "As declared to the AEC. Many donations go to parties, so a low seat figure does not mean no money was raised. Named donors are shown only above $16,900.",
   "sources": "AEC 2025 results via Plain Politics; AEC boundaries March 2025; AEC Transparency Register; Parliament of Australia. Downloaded 25 Dec 2026. Not an official AEC product."
  },
@@ -7036,7 +7421,12 @@
     "donors": 0
    }
   },
-  "party_money_2024_25": "Katter's Australian, all branches: $742,860 total receipts, including $251,667 itemised as donations. Includes money moved between branches. Not specific to this seat.",
+  "party_money_2024_25": {
+   "party": "Katter's Australian",
+   "total_receipts": 742860,
+   "itemised_donations": 251667,
+   "text": "Katter's Australian, all branches: $742,860 total receipts, including $251,667 itemised as donations. Includes money moved between branches. Not specific to this seat."
+  },
   "about_donations": "As declared to the AEC. Many donations go to parties, so a low seat figure does not mean no money was raised. Named donors are shown only above $16,900.",
   "sources": "AEC 2025 results via Plain Politics; AEC boundaries March 2025; AEC Transparency Register; Parliament of Australia. Downloaded 25 Dec 2026. Not an official AEC product."
  },
@@ -7108,7 +7498,12 @@
   },
   "donations_2026_by_election": null,
   "mp_annual_returns": null,
-  "party_money_2024_25": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat.",
+  "party_money_2024_25": {
+   "party": "Labor",
+   "total_receipts": 161752717,
+   "itemised_donations": 29931769,
+   "text": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat."
+  },
   "about_donations": "As declared to the AEC. Many donations go to parties, so a low seat figure does not mean no money was raised. Named donors are shown only above $16,900.",
   "sources": "AEC 2025 results via Plain Politics; AEC boundaries March 2025; AEC Transparency Register; Parliament of Australia. Downloaded 25 Dec 2026. Not an official AEC product."
  },
@@ -7184,7 +7579,12 @@
   },
   "donations_2026_by_election": null,
   "mp_annual_returns": null,
-  "party_money_2024_25": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat.",
+  "party_money_2024_25": {
+   "party": "Labor",
+   "total_receipts": 161752717,
+   "itemised_donations": 29931769,
+   "text": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat."
+  },
   "about_donations": "As declared to the AEC. Many donations go to parties, so a low seat figure does not mean no money was raised. Named donors are shown only above $16,900.",
   "sources": "AEC 2025 results via Plain Politics; AEC boundaries March 2025; AEC Transparency Register; Parliament of Australia. Downloaded 25 Dec 2026. Not an official AEC product."
  },
@@ -7366,7 +7766,12 @@
   },
   "donations_2026_by_election": null,
   "mp_annual_returns": null,
-  "party_money_2024_25": "Liberal and LNP, all branches: $205,442,684 total receipts, including $32,705,191 itemised as donations. Includes money moved between branches. Not specific to this seat.",
+  "party_money_2024_25": {
+   "party": "Liberal and LNP",
+   "total_receipts": 205442684,
+   "itemised_donations": 32705191,
+   "text": "Liberal and LNP, all branches: $205,442,684 total receipts, including $32,705,191 itemised as donations. Includes money moved between branches. Not specific to this seat."
+  },
   "about_donations": "As declared to the AEC. Many donations go to parties, so a low seat figure does not mean no money was raised. Named donors are shown only above $16,900.",
   "sources": "AEC 2025 results via Plain Politics; AEC boundaries March 2025; AEC Transparency Register; Parliament of Australia. Downloaded 25 Dec 2026. Not an official AEC product."
  },
@@ -7448,7 +7853,12 @@
   },
   "donations_2026_by_election": null,
   "mp_annual_returns": null,
-  "party_money_2024_25": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat.",
+  "party_money_2024_25": {
+   "party": "Labor",
+   "total_receipts": 161752717,
+   "itemised_donations": 29931769,
+   "text": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat."
+  },
   "about_donations": "As declared to the AEC. Many donations go to parties, so a low seat figure does not mean no money was raised. Named donors are shown only above $16,900.",
   "sources": "AEC 2025 results via Plain Politics; AEC boundaries March 2025; AEC Transparency Register; Parliament of Australia. Downloaded 25 Dec 2026. Not an official AEC product."
  },
@@ -7545,7 +7955,12 @@
   },
   "donations_2026_by_election": null,
   "mp_annual_returns": null,
-  "party_money_2024_25": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat.",
+  "party_money_2024_25": {
+   "party": "Labor",
+   "total_receipts": 161752717,
+   "itemised_donations": 29931769,
+   "text": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat."
+  },
   "about_donations": "As declared to the AEC. Many donations go to parties, so a low seat figure does not mean no money was raised. Named donors are shown only above $16,900.",
   "sources": "AEC 2025 results via Plain Politics; AEC boundaries March 2025; AEC Transparency Register; Parliament of Australia. Downloaded 25 Dec 2026. Not an official AEC product."
  },
@@ -7616,7 +8031,12 @@
   },
   "donations_2026_by_election": null,
   "mp_annual_returns": null,
-  "party_money_2024_25": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat.",
+  "party_money_2024_25": {
+   "party": "Labor",
+   "total_receipts": 161752717,
+   "itemised_donations": 29931769,
+   "text": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat."
+  },
   "about_donations": "As declared to the AEC. Many donations go to parties, so a low seat figure does not mean no money was raised. Named donors are shown only above $16,900.",
   "sources": "AEC 2025 results via Plain Politics; AEC boundaries March 2025; AEC Transparency Register; Parliament of Australia. Downloaded 25 Dec 2026. Not an official AEC product."
  },
@@ -7719,7 +8139,12 @@
   },
   "donations_2026_by_election": null,
   "mp_annual_returns": null,
-  "party_money_2024_25": "Liberal and LNP, all branches: $205,442,684 total receipts, including $32,705,191 itemised as donations. Includes money moved between branches. Not specific to this seat.",
+  "party_money_2024_25": {
+   "party": "Liberal and LNP",
+   "total_receipts": 205442684,
+   "itemised_donations": 32705191,
+   "text": "Liberal and LNP, all branches: $205,442,684 total receipts, including $32,705,191 itemised as donations. Includes money moved between branches. Not specific to this seat."
+  },
   "about_donations": "As declared to the AEC. Many donations go to parties, so a low seat figure does not mean no money was raised. Named donors are shown only above $16,900.",
   "sources": "AEC 2025 results via Plain Politics; AEC boundaries March 2025; AEC Transparency Register; Parliament of Australia. Downloaded 25 Dec 2026. Not an official AEC product."
  },
@@ -7801,7 +8226,12 @@
     "donors": 0
    }
   },
-  "party_money_2024_25": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat.",
+  "party_money_2024_25": {
+   "party": "Labor",
+   "total_receipts": 161752717,
+   "itemised_donations": 29931769,
+   "text": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat."
+  },
   "about_donations": "As declared to the AEC. Many donations go to parties, so a low seat figure does not mean no money was raised. Named donors are shown only above $16,900.",
   "sources": "AEC 2025 results via Plain Politics; AEC boundaries March 2025; AEC Transparency Register; Parliament of Australia. Downloaded 25 Dec 2026. Not an official AEC product."
  },
@@ -7865,7 +8295,12 @@
   },
   "donations_2026_by_election": null,
   "mp_annual_returns": null,
-  "party_money_2024_25": "Liberal and LNP, all branches: $205,442,684 total receipts, including $32,705,191 itemised as donations. Includes money moved between branches. Not specific to this seat.",
+  "party_money_2024_25": {
+   "party": "Liberal and LNP",
+   "total_receipts": 205442684,
+   "itemised_donations": 32705191,
+   "text": "Liberal and LNP, all branches: $205,442,684 total receipts, including $32,705,191 itemised as donations. Includes money moved between branches. Not specific to this seat."
+  },
   "about_donations": "As declared to the AEC. Many donations go to parties, so a low seat figure does not mean no money was raised. Named donors are shown only above $16,900.",
   "sources": "AEC 2025 results via Plain Politics; AEC boundaries March 2025; AEC Transparency Register; Parliament of Australia. Downloaded 25 Dec 2026. Not an official AEC product."
  },
@@ -7978,7 +8413,12 @@
   },
   "donations_2026_by_election": null,
   "mp_annual_returns": null,
-  "party_money_2024_25": "Nationals, all branches: $14,317,181 total receipts, including $1,400,024 itemised as donations. Includes money moved between branches. Not specific to this seat.",
+  "party_money_2024_25": {
+   "party": "Nationals",
+   "total_receipts": 14317181,
+   "itemised_donations": 1400024,
+   "text": "Nationals, all branches: $14,317,181 total receipts, including $1,400,024 itemised as donations. Includes money moved between branches. Not specific to this seat."
+  },
   "about_donations": "As declared to the AEC. Many donations go to parties, so a low seat figure does not mean no money was raised. Named donors are shown only above $16,900.",
   "sources": "AEC 2025 results via Plain Politics; AEC boundaries March 2025; AEC Transparency Register; Parliament of Australia. Downloaded 25 Dec 2026. Not an official AEC product."
  },
@@ -8065,7 +8505,12 @@
   },
   "donations_2026_by_election": null,
   "mp_annual_returns": null,
-  "party_money_2024_25": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat.",
+  "party_money_2024_25": {
+   "party": "Labor",
+   "total_receipts": 161752717,
+   "itemised_donations": 29931769,
+   "text": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat."
+  },
   "about_donations": "As declared to the AEC. Many donations go to parties, so a low seat figure does not mean no money was raised. Named donors are shown only above $16,900.",
   "sources": "AEC 2025 results via Plain Politics; AEC boundaries March 2025; AEC Transparency Register; Parliament of Australia. Downloaded 25 Dec 2026. Not an official AEC product."
  },
@@ -8141,7 +8586,12 @@
   },
   "donations_2026_by_election": null,
   "mp_annual_returns": null,
-  "party_money_2024_25": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat.",
+  "party_money_2024_25": {
+   "party": "Labor",
+   "total_receipts": 161752717,
+   "itemised_donations": 29931769,
+   "text": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat."
+  },
   "about_donations": "As declared to the AEC. Many donations go to parties, so a low seat figure does not mean no money was raised. Named donors are shown only above $16,900.",
   "sources": "AEC 2025 results via Plain Politics; AEC boundaries March 2025; AEC Transparency Register; Parliament of Australia. Downloaded 25 Dec 2026. Not an official AEC product."
  },
@@ -8319,7 +8769,12 @@
   },
   "donations_2026_by_election": null,
   "mp_annual_returns": null,
-  "party_money_2024_25": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat.",
+  "party_money_2024_25": {
+   "party": "Labor",
+   "total_receipts": 161752717,
+   "itemised_donations": 29931769,
+   "text": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat."
+  },
   "about_donations": "As declared to the AEC. Many donations go to parties, so a low seat figure does not mean no money was raised. Named donors are shown only above $16,900.",
   "sources": "AEC 2025 results via Plain Politics; AEC boundaries March 2025; AEC Transparency Register; Parliament of Australia. Downloaded 25 Dec 2026. Not an official AEC product."
  },
@@ -8388,7 +8843,12 @@
     "donors": 0
    }
   },
-  "party_money_2024_25": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat.",
+  "party_money_2024_25": {
+   "party": "Labor",
+   "total_receipts": 161752717,
+   "itemised_donations": 29931769,
+   "text": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat."
+  },
   "about_donations": "As declared to the AEC. Many donations go to parties, so a low seat figure does not mean no money was raised. Named donors are shown only above $16,900.",
   "sources": "AEC 2025 results via Plain Politics; AEC boundaries March 2025; AEC Transparency Register; Parliament of Australia. Downloaded 25 Dec 2026. Not an official AEC product."
  },
@@ -8480,7 +8940,12 @@
     "donors": 0
    }
   },
-  "party_money_2024_25": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat.",
+  "party_money_2024_25": {
+   "party": "Labor",
+   "total_receipts": 161752717,
+   "itemised_donations": 29931769,
+   "text": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat."
+  },
   "about_donations": "As declared to the AEC. Many donations go to parties, so a low seat figure does not mean no money was raised. Named donors are shown only above $16,900.",
   "sources": "AEC 2025 results via Plain Politics; AEC boundaries March 2025; AEC Transparency Register; Parliament of Australia. Downloaded 25 Dec 2026. Not an official AEC product."
  },
@@ -8567,7 +9032,12 @@
   },
   "donations_2026_by_election": null,
   "mp_annual_returns": null,
-  "party_money_2024_25": "Nationals, all branches: $14,317,181 total receipts, including $1,400,024 itemised as donations. Includes money moved between branches. Not specific to this seat.",
+  "party_money_2024_25": {
+   "party": "Nationals",
+   "total_receipts": 14317181,
+   "itemised_donations": 1400024,
+   "text": "Nationals, all branches: $14,317,181 total receipts, including $1,400,024 itemised as donations. Includes money moved between branches. Not specific to this seat."
+  },
   "about_donations": "As declared to the AEC. Many donations go to parties, so a low seat figure does not mean no money was raised. Named donors are shown only above $16,900.",
   "sources": "AEC 2025 results via Plain Politics; AEC boundaries March 2025; AEC Transparency Register; Parliament of Australia. Downloaded 25 Dec 2026. Not an official AEC product."
  },
@@ -8648,7 +9118,12 @@
   },
   "donations_2026_by_election": null,
   "mp_annual_returns": null,
-  "party_money_2024_25": "Liberal and LNP, all branches: $205,442,684 total receipts, including $32,705,191 itemised as donations. Includes money moved between branches. Not specific to this seat.",
+  "party_money_2024_25": {
+   "party": "Liberal and LNP",
+   "total_receipts": 205442684,
+   "itemised_donations": 32705191,
+   "text": "Liberal and LNP, all branches: $205,442,684 total receipts, including $32,705,191 itemised as donations. Includes money moved between branches. Not specific to this seat."
+  },
   "about_donations": "As declared to the AEC. Many donations go to parties, so a low seat figure does not mean no money was raised. Named donors are shown only above $16,900.",
   "sources": "AEC 2025 results via Plain Politics; AEC boundaries March 2025; AEC Transparency Register; Parliament of Australia. Downloaded 25 Dec 2026. Not an official AEC product."
  },
@@ -8702,7 +9177,12 @@
   },
   "donations_2026_by_election": null,
   "mp_annual_returns": null,
-  "party_money_2024_25": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat.",
+  "party_money_2024_25": {
+   "party": "Labor",
+   "total_receipts": 161752717,
+   "itemised_donations": 29931769,
+   "text": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat."
+  },
   "about_donations": "As declared to the AEC. Many donations go to parties, so a low seat figure does not mean no money was raised. Named donors are shown only above $16,900.",
   "sources": "AEC 2025 results via Plain Politics; AEC boundaries March 2025; AEC Transparency Register; Parliament of Australia. Downloaded 25 Dec 2026. Not an official AEC product."
  },
@@ -8796,7 +9276,12 @@
   },
   "donations_2026_by_election": null,
   "mp_annual_returns": null,
-  "party_money_2024_25": "Centre Alliance, all branches: $47,962 total receipts, including $0 itemised as donations. Includes money moved between branches. Not specific to this seat.",
+  "party_money_2024_25": {
+   "party": "Centre Alliance",
+   "total_receipts": 47962,
+   "itemised_donations": 0,
+   "text": "Centre Alliance, all branches: $47,962 total receipts, including $0 itemised as donations. Includes money moved between branches. Not specific to this seat."
+  },
   "about_donations": "As declared to the AEC. Many donations go to parties, so a low seat figure does not mean no money was raised. Named donors are shown only above $16,900.",
   "sources": "AEC 2025 results via Plain Politics; AEC boundaries March 2025; AEC Transparency Register; Parliament of Australia. Downloaded 25 Dec 2026. Not an official AEC product."
  },
@@ -8882,7 +9367,12 @@
   },
   "donations_2026_by_election": null,
   "mp_annual_returns": null,
-  "party_money_2024_25": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat.",
+  "party_money_2024_25": {
+   "party": "Labor",
+   "total_receipts": 161752717,
+   "itemised_donations": 29931769,
+   "text": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat."
+  },
   "about_donations": "As declared to the AEC. Many donations go to parties, so a low seat figure does not mean no money was raised. Named donors are shown only above $16,900.",
   "sources": "AEC 2025 results via Plain Politics; AEC boundaries March 2025; AEC Transparency Register; Parliament of Australia. Downloaded 25 Dec 2026. Not an official AEC product."
  },
@@ -8954,7 +9444,12 @@
   },
   "donations_2026_by_election": null,
   "mp_annual_returns": null,
-  "party_money_2024_25": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat.",
+  "party_money_2024_25": {
+   "party": "Labor",
+   "total_receipts": 161752717,
+   "itemised_donations": 29931769,
+   "text": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat."
+  },
   "about_donations": "As declared to the AEC. Many donations go to parties, so a low seat figure does not mean no money was raised. Named donors are shown only above $16,900.",
   "sources": "AEC 2025 results via Plain Politics; AEC boundaries March 2025; AEC Transparency Register; Parliament of Australia. Downloaded 25 Dec 2026. Not an official AEC product."
  },
@@ -9078,7 +9573,12 @@
   },
   "donations_2026_by_election": null,
   "mp_annual_returns": null,
-  "party_money_2024_25": "Liberal and LNP, all branches: $205,442,684 total receipts, including $32,705,191 itemised as donations. Includes money moved between branches. Not specific to this seat.",
+  "party_money_2024_25": {
+   "party": "Liberal and LNP",
+   "total_receipts": 205442684,
+   "itemised_donations": 32705191,
+   "text": "Liberal and LNP, all branches: $205,442,684 total receipts, including $32,705,191 itemised as donations. Includes money moved between branches. Not specific to this seat."
+  },
   "about_donations": "As declared to the AEC. Many donations go to parties, so a low seat figure does not mean no money was raised. Named donors are shown only above $16,900.",
   "sources": "AEC 2025 results via Plain Politics; AEC boundaries March 2025; AEC Transparency Register; Parliament of Australia. Downloaded 25 Dec 2026. Not an official AEC product."
  },
@@ -9161,7 +9661,12 @@
   },
   "donations_2026_by_election": null,
   "mp_annual_returns": null,
-  "party_money_2024_25": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat.",
+  "party_money_2024_25": {
+   "party": "Labor",
+   "total_receipts": 161752717,
+   "itemised_donations": 29931769,
+   "text": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat."
+  },
   "about_donations": "As declared to the AEC. Many donations go to parties, so a low seat figure does not mean no money was raised. Named donors are shown only above $16,900.",
   "sources": "AEC 2025 results via Plain Politics; AEC boundaries March 2025; AEC Transparency Register; Parliament of Australia. Downloaded 25 Dec 2026. Not an official AEC product."
  },
@@ -9248,7 +9753,12 @@
   },
   "donations_2026_by_election": null,
   "mp_annual_returns": null,
-  "party_money_2024_25": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat.",
+  "party_money_2024_25": {
+   "party": "Labor",
+   "total_receipts": 161752717,
+   "itemised_donations": 29931769,
+   "text": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat."
+  },
   "about_donations": "As declared to the AEC. Many donations go to parties, so a low seat figure does not mean no money was raised. Named donors are shown only above $16,900.",
   "sources": "AEC 2025 results via Plain Politics; AEC boundaries March 2025; AEC Transparency Register; Parliament of Australia. Downloaded 25 Dec 2026. Not an official AEC product."
  },
@@ -9314,7 +9824,12 @@
   },
   "donations_2026_by_election": null,
   "mp_annual_returns": null,
-  "party_money_2024_25": "Liberal and LNP, all branches: $205,442,684 total receipts, including $32,705,191 itemised as donations. Includes money moved between branches. Not specific to this seat.",
+  "party_money_2024_25": {
+   "party": "Liberal and LNP",
+   "total_receipts": 205442684,
+   "itemised_donations": 32705191,
+   "text": "Liberal and LNP, all branches: $205,442,684 total receipts, including $32,705,191 itemised as donations. Includes money moved between branches. Not specific to this seat."
+  },
   "about_donations": "As declared to the AEC. Many donations go to parties, so a low seat figure does not mean no money was raised. Named donors are shown only above $16,900.",
   "sources": "AEC 2025 results via Plain Politics; AEC boundaries March 2025; AEC Transparency Register; Parliament of Australia. Downloaded 25 Dec 2026. Not an official AEC product."
  },
@@ -9417,7 +9932,12 @@
   },
   "donations_2026_by_election": null,
   "mp_annual_returns": null,
-  "party_money_2024_25": "Liberal and LNP, all branches: $205,442,684 total receipts, including $32,705,191 itemised as donations. Includes money moved between branches. Not specific to this seat.",
+  "party_money_2024_25": {
+   "party": "Liberal and LNP",
+   "total_receipts": 205442684,
+   "itemised_donations": 32705191,
+   "text": "Liberal and LNP, all branches: $205,442,684 total receipts, including $32,705,191 itemised as donations. Includes money moved between branches. Not specific to this seat."
+  },
   "about_donations": "As declared to the AEC. Many donations go to parties, so a low seat figure does not mean no money was raised. Named donors are shown only above $16,900.",
   "sources": "AEC 2025 results via Plain Politics; AEC boundaries March 2025; AEC Transparency Register; Parliament of Australia. Downloaded 25 Dec 2026. Not an official AEC product."
  },
@@ -9510,7 +10030,12 @@
   },
   "donations_2026_by_election": null,
   "mp_annual_returns": null,
-  "party_money_2024_25": "Liberal and LNP, all branches: $205,442,684 total receipts, including $32,705,191 itemised as donations. Includes money moved between branches. Not specific to this seat.",
+  "party_money_2024_25": {
+   "party": "Liberal and LNP",
+   "total_receipts": 205442684,
+   "itemised_donations": 32705191,
+   "text": "Liberal and LNP, all branches: $205,442,684 total receipts, including $32,705,191 itemised as donations. Includes money moved between branches. Not specific to this seat."
+  },
   "about_donations": "As declared to the AEC. Many donations go to parties, so a low seat figure does not mean no money was raised. Named donors are shown only above $16,900.",
   "sources": "AEC 2025 results via Plain Politics; AEC boundaries March 2025; AEC Transparency Register; Parliament of Australia. Downloaded 25 Dec 2026. Not an official AEC product."
  },
@@ -9598,7 +10123,12 @@
   },
   "donations_2026_by_election": null,
   "mp_annual_returns": null,
-  "party_money_2024_25": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat.",
+  "party_money_2024_25": {
+   "party": "Labor",
+   "total_receipts": 161752717,
+   "itemised_donations": 29931769,
+   "text": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat."
+  },
   "about_donations": "As declared to the AEC. Many donations go to parties, so a low seat figure does not mean no money was raised. Named donors are shown only above $16,900.",
   "sources": "AEC 2025 results via Plain Politics; AEC boundaries March 2025; AEC Transparency Register; Parliament of Australia. Downloaded 25 Dec 2026. Not an official AEC product."
  },
@@ -9679,7 +10209,12 @@
   },
   "donations_2026_by_election": null,
   "mp_annual_returns": null,
-  "party_money_2024_25": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat.",
+  "party_money_2024_25": {
+   "party": "Labor",
+   "total_receipts": 161752717,
+   "itemised_donations": 29931769,
+   "text": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat."
+  },
   "about_donations": "As declared to the AEC. Many donations go to parties, so a low seat figure does not mean no money was raised. Named donors are shown only above $16,900.",
   "sources": "AEC 2025 results via Plain Politics; AEC boundaries March 2025; AEC Transparency Register; Parliament of Australia. Downloaded 25 Dec 2026. Not an official AEC product."
  },
@@ -9755,7 +10290,12 @@
   },
   "donations_2026_by_election": null,
   "mp_annual_returns": null,
-  "party_money_2024_25": "One Nation, all branches: $3,323,609 total receipts, including $152,000 itemised as donations. Includes money moved between branches. Not specific to this seat.",
+  "party_money_2024_25": {
+   "party": "One Nation",
+   "total_receipts": 3323609,
+   "itemised_donations": 152000,
+   "text": "One Nation, all branches: $3,323,609 total receipts, including $152,000 itemised as donations. Includes money moved between branches. Not specific to this seat."
+  },
   "about_donations": "As declared to the AEC. Many donations go to parties, so a low seat figure does not mean no money was raised. Named donors are shown only above $16,900.",
   "sources": "AEC 2025 results via Plain Politics; AEC boundaries March 2025; AEC Transparency Register; Parliament of Australia. Downloaded 25 Dec 2026. Not an official AEC product."
  },
@@ -9836,7 +10376,12 @@
   },
   "donations_2026_by_election": null,
   "mp_annual_returns": null,
-  "party_money_2024_25": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat.",
+  "party_money_2024_25": {
+   "party": "Labor",
+   "total_receipts": 161752717,
+   "itemised_donations": 29931769,
+   "text": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat."
+  },
   "about_donations": "As declared to the AEC. Many donations go to parties, so a low seat figure does not mean no money was raised. Named donors are shown only above $16,900.",
   "sources": "AEC 2025 results via Plain Politics; AEC boundaries March 2025; AEC Transparency Register; Parliament of Australia. Downloaded 25 Dec 2026. Not an official AEC product."
  },
@@ -9912,7 +10457,12 @@
   },
   "donations_2026_by_election": null,
   "mp_annual_returns": null,
-  "party_money_2024_25": "Nationals, all branches: $14,317,181 total receipts, including $1,400,024 itemised as donations. Includes money moved between branches. Not specific to this seat.",
+  "party_money_2024_25": {
+   "party": "Nationals",
+   "total_receipts": 14317181,
+   "itemised_donations": 1400024,
+   "text": "Nationals, all branches: $14,317,181 total receipts, including $1,400,024 itemised as donations. Includes money moved between branches. Not specific to this seat."
+  },
   "about_donations": "As declared to the AEC. Many donations go to parties, so a low seat figure does not mean no money was raised. Named donors are shown only above $16,900.",
   "sources": "AEC 2025 results via Plain Politics; AEC boundaries March 2025; AEC Transparency Register; Parliament of Australia. Downloaded 25 Dec 2026. Not an official AEC product."
  },
@@ -9999,7 +10549,12 @@
   },
   "donations_2026_by_election": null,
   "mp_annual_returns": null,
-  "party_money_2024_25": "Liberal and LNP, all branches: $205,442,684 total receipts, including $32,705,191 itemised as donations. Includes money moved between branches. Not specific to this seat.",
+  "party_money_2024_25": {
+   "party": "Liberal and LNP",
+   "total_receipts": 205442684,
+   "itemised_donations": 32705191,
+   "text": "Liberal and LNP, all branches: $205,442,684 total receipts, including $32,705,191 itemised as donations. Includes money moved between branches. Not specific to this seat."
+  },
   "about_donations": "As declared to the AEC. Many donations go to parties, so a low seat figure does not mean no money was raised. Named donors are shown only above $16,900.",
   "sources": "AEC 2025 results via Plain Politics; AEC boundaries March 2025; AEC Transparency Register; Parliament of Australia. Downloaded 25 Dec 2026. Not an official AEC product."
  },
@@ -10081,7 +10636,12 @@
   },
   "donations_2026_by_election": null,
   "mp_annual_returns": null,
-  "party_money_2024_25": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat.",
+  "party_money_2024_25": {
+   "party": "Labor",
+   "total_receipts": 161752717,
+   "itemised_donations": 29931769,
+   "text": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat."
+  },
   "about_donations": "As declared to the AEC. Many donations go to parties, so a low seat figure does not mean no money was raised. Named donors are shown only above $16,900.",
   "sources": "AEC 2025 results via Plain Politics; AEC boundaries March 2025; AEC Transparency Register; Parliament of Australia. Downloaded 25 Dec 2026. Not an official AEC product."
  },
@@ -10178,7 +10738,12 @@
   },
   "donations_2026_by_election": null,
   "mp_annual_returns": null,
-  "party_money_2024_25": "Nationals, all branches: $14,317,181 total receipts, including $1,400,024 itemised as donations. Includes money moved between branches. Not specific to this seat.",
+  "party_money_2024_25": {
+   "party": "Nationals",
+   "total_receipts": 14317181,
+   "itemised_donations": 1400024,
+   "text": "Nationals, all branches: $14,317,181 total receipts, including $1,400,024 itemised as donations. Includes money moved between branches. Not specific to this seat."
+  },
   "about_donations": "As declared to the AEC. Many donations go to parties, so a low seat figure does not mean no money was raised. Named donors are shown only above $16,900.",
   "sources": "AEC 2025 results via Plain Politics; AEC boundaries March 2025; AEC Transparency Register; Parliament of Australia. Downloaded 25 Dec 2026. Not an official AEC product."
  },
@@ -10275,7 +10840,12 @@
   },
   "donations_2026_by_election": null,
   "mp_annual_returns": null,
-  "party_money_2024_25": "Nationals, all branches: $14,317,181 total receipts, including $1,400,024 itemised as donations. Includes money moved between branches. Not specific to this seat.",
+  "party_money_2024_25": {
+   "party": "Nationals",
+   "total_receipts": 14317181,
+   "itemised_donations": 1400024,
+   "text": "Nationals, all branches: $14,317,181 total receipts, including $1,400,024 itemised as donations. Includes money moved between branches. Not specific to this seat."
+  },
   "about_donations": "As declared to the AEC. Many donations go to parties, so a low seat figure does not mean no money was raised. Named donors are shown only above $16,900.",
   "sources": "AEC 2025 results via Plain Politics; AEC boundaries March 2025; AEC Transparency Register; Parliament of Australia. Downloaded 25 Dec 2026. Not an official AEC product."
  },
@@ -10357,7 +10927,12 @@
   },
   "donations_2026_by_election": null,
   "mp_annual_returns": null,
-  "party_money_2024_25": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat.",
+  "party_money_2024_25": {
+   "party": "Labor",
+   "total_receipts": 161752717,
+   "itemised_donations": 29931769,
+   "text": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat."
+  },
   "about_donations": "As declared to the AEC. Many donations go to parties, so a low seat figure does not mean no money was raised. Named donors are shown only above $16,900.",
   "sources": "AEC 2025 results via Plain Politics; AEC boundaries March 2025; AEC Transparency Register; Parliament of Australia. Downloaded 25 Dec 2026. Not an official AEC product."
  },
@@ -10450,7 +11025,12 @@
   },
   "donations_2026_by_election": null,
   "mp_annual_returns": null,
-  "party_money_2024_25": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat.",
+  "party_money_2024_25": {
+   "party": "Labor",
+   "total_receipts": 161752717,
+   "itemised_donations": 29931769,
+   "text": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat."
+  },
   "about_donations": "As declared to the AEC. Many donations go to parties, so a low seat figure does not mean no money was raised. Named donors are shown only above $16,900.",
   "sources": "AEC 2025 results via Plain Politics; AEC boundaries March 2025; AEC Transparency Register; Parliament of Australia. Downloaded 25 Dec 2026. Not an official AEC product."
  },
@@ -10514,7 +11094,12 @@
   },
   "donations_2026_by_election": null,
   "mp_annual_returns": null,
-  "party_money_2024_25": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat.",
+  "party_money_2024_25": {
+   "party": "Labor",
+   "total_receipts": 161752717,
+   "itemised_donations": 29931769,
+   "text": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat."
+  },
   "about_donations": "As declared to the AEC. Many donations go to parties, so a low seat figure does not mean no money was raised. Named donors are shown only above $16,900.",
   "sources": "AEC 2025 results via Plain Politics; AEC boundaries March 2025; AEC Transparency Register; Parliament of Australia. Downloaded 25 Dec 2026. Not an official AEC product."
  },
@@ -10568,7 +11153,12 @@
   },
   "donations_2026_by_election": null,
   "mp_annual_returns": null,
-  "party_money_2024_25": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat.",
+  "party_money_2024_25": {
+   "party": "Labor",
+   "total_receipts": 161752717,
+   "itemised_donations": 29931769,
+   "text": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat."
+  },
   "about_donations": "As declared to the AEC. Many donations go to parties, so a low seat figure does not mean no money was raised. Named donors are shown only above $16,900.",
   "sources": "AEC 2025 results via Plain Politics; AEC boundaries March 2025; AEC Transparency Register; Parliament of Australia. Downloaded 25 Dec 2026. Not an official AEC product."
  },
@@ -10632,7 +11222,12 @@
   },
   "donations_2026_by_election": null,
   "mp_annual_returns": null,
-  "party_money_2024_25": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat.",
+  "party_money_2024_25": {
+   "party": "Labor",
+   "total_receipts": 161752717,
+   "itemised_donations": 29931769,
+   "text": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat."
+  },
   "about_donations": "As declared to the AEC. Many donations go to parties, so a low seat figure does not mean no money was raised. Named donors are shown only above $16,900.",
   "sources": "AEC 2025 results via Plain Politics; AEC boundaries March 2025; AEC Transparency Register; Parliament of Australia. Downloaded 25 Dec 2026. Not an official AEC product."
  },
@@ -10713,7 +11308,12 @@
   },
   "donations_2026_by_election": null,
   "mp_annual_returns": null,
-  "party_money_2024_25": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat.",
+  "party_money_2024_25": {
+   "party": "Labor",
+   "total_receipts": 161752717,
+   "itemised_donations": 29931769,
+   "text": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat."
+  },
   "about_donations": "As declared to the AEC. Many donations go to parties, so a low seat figure does not mean no money was raised. Named donors are shown only above $16,900.",
   "sources": "AEC 2025 results via Plain Politics; AEC boundaries March 2025; AEC Transparency Register; Parliament of Australia. Downloaded 25 Dec 2026. Not an official AEC product."
  },
@@ -10789,7 +11389,12 @@
   },
   "donations_2026_by_election": null,
   "mp_annual_returns": null,
-  "party_money_2024_25": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat.",
+  "party_money_2024_25": {
+   "party": "Labor",
+   "total_receipts": 161752717,
+   "itemised_donations": 29931769,
+   "text": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat."
+  },
   "about_donations": "As declared to the AEC. Many donations go to parties, so a low seat figure does not mean no money was raised. Named donors are shown only above $16,900.",
   "sources": "AEC 2025 results via Plain Politics; AEC boundaries March 2025; AEC Transparency Register; Parliament of Australia. Downloaded 25 Dec 2026. Not an official AEC product."
  },
@@ -10887,7 +11492,12 @@
   },
   "donations_2026_by_election": null,
   "mp_annual_returns": null,
-  "party_money_2024_25": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat.",
+  "party_money_2024_25": {
+   "party": "Labor",
+   "total_receipts": 161752717,
+   "itemised_donations": 29931769,
+   "text": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat."
+  },
   "about_donations": "As declared to the AEC. Many donations go to parties, so a low seat figure does not mean no money was raised. Named donors are shown only above $16,900.",
   "sources": "AEC 2025 results via Plain Politics; AEC boundaries March 2025; AEC Transparency Register; Parliament of Australia. Downloaded 25 Dec 2026. Not an official AEC product."
  },
@@ -10996,7 +11606,12 @@
   },
   "donations_2026_by_election": null,
   "mp_annual_returns": null,
-  "party_money_2024_25": "Nationals, all branches: $14,317,181 total receipts, including $1,400,024 itemised as donations. Includes money moved between branches. Not specific to this seat.",
+  "party_money_2024_25": {
+   "party": "Nationals",
+   "total_receipts": 14317181,
+   "itemised_donations": 1400024,
+   "text": "Nationals, all branches: $14,317,181 total receipts, including $1,400,024 itemised as donations. Includes money moved between branches. Not specific to this seat."
+  },
   "about_donations": "As declared to the AEC. Many donations go to parties, so a low seat figure does not mean no money was raised. Named donors are shown only above $16,900.",
   "sources": "AEC 2025 results via Plain Politics; AEC boundaries March 2025; AEC Transparency Register; Parliament of Australia. Downloaded 25 Dec 2026. Not an official AEC product."
  },
@@ -11078,7 +11693,12 @@
   },
   "donations_2026_by_election": null,
   "mp_annual_returns": null,
-  "party_money_2024_25": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat.",
+  "party_money_2024_25": {
+   "party": "Labor",
+   "total_receipts": 161752717,
+   "itemised_donations": 29931769,
+   "text": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat."
+  },
   "about_donations": "As declared to the AEC. Many donations go to parties, so a low seat figure does not mean no money was raised. Named donors are shown only above $16,900.",
   "sources": "AEC 2025 results via Plain Politics; AEC boundaries March 2025; AEC Transparency Register; Parliament of Australia. Downloaded 25 Dec 2026. Not an official AEC product."
  },
@@ -11165,7 +11785,12 @@
   },
   "donations_2026_by_election": null,
   "mp_annual_returns": null,
-  "party_money_2024_25": "Greens, all branches: $35,979,690 total receipts, including $5,805,514 itemised as donations. Includes money moved between branches. Not specific to this seat.",
+  "party_money_2024_25": {
+   "party": "Greens",
+   "total_receipts": 35979690,
+   "itemised_donations": 5805514,
+   "text": "Greens, all branches: $35,979,690 total receipts, including $5,805,514 itemised as donations. Includes money moved between branches. Not specific to this seat."
+  },
   "about_donations": "As declared to the AEC. Many donations go to parties, so a low seat figure does not mean no money was raised. Named donors are shown only above $16,900.",
   "sources": "AEC 2025 results via Plain Politics; AEC boundaries March 2025; AEC Transparency Register; Parliament of Australia. Downloaded 25 Dec 2026. Not an official AEC product."
  },
@@ -11258,7 +11883,12 @@
   },
   "donations_2026_by_election": null,
   "mp_annual_returns": null,
-  "party_money_2024_25": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat.",
+  "party_money_2024_25": {
+   "party": "Labor",
+   "total_receipts": 161752717,
+   "itemised_donations": 29931769,
+   "text": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat."
+  },
   "about_donations": "As declared to the AEC. Many donations go to parties, so a low seat figure does not mean no money was raised. Named donors are shown only above $16,900.",
   "sources": "AEC 2025 results via Plain Politics; AEC boundaries March 2025; AEC Transparency Register; Parliament of Australia. Downloaded 25 Dec 2026. Not an official AEC product."
  },
@@ -11327,7 +11957,12 @@
   },
   "donations_2026_by_election": null,
   "mp_annual_returns": null,
-  "party_money_2024_25": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat.",
+  "party_money_2024_25": {
+   "party": "Labor",
+   "total_receipts": 161752717,
+   "itemised_donations": 29931769,
+   "text": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat."
+  },
   "about_donations": "As declared to the AEC. Many donations go to parties, so a low seat figure does not mean no money was raised. Named donors are shown only above $16,900.",
   "sources": "AEC 2025 results via Plain Politics; AEC boundaries March 2025; AEC Transparency Register; Parliament of Australia. Downloaded 25 Dec 2026. Not an official AEC product."
  },
@@ -11410,7 +12045,12 @@
   },
   "donations_2026_by_election": null,
   "mp_annual_returns": null,
-  "party_money_2024_25": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat.",
+  "party_money_2024_25": {
+   "party": "Labor",
+   "total_receipts": 161752717,
+   "itemised_donations": 29931769,
+   "text": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat."
+  },
   "about_donations": "As declared to the AEC. Many donations go to parties, so a low seat figure does not mean no money was raised. Named donors are shown only above $16,900.",
   "sources": "AEC 2025 results via Plain Politics; AEC boundaries March 2025; AEC Transparency Register; Parliament of Australia. Downloaded 25 Dec 2026. Not an official AEC product."
  },
@@ -11503,7 +12143,12 @@
   },
   "donations_2026_by_election": null,
   "mp_annual_returns": null,
-  "party_money_2024_25": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat.",
+  "party_money_2024_25": {
+   "party": "Labor",
+   "total_receipts": 161752717,
+   "itemised_donations": 29931769,
+   "text": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat."
+  },
   "about_donations": "As declared to the AEC. Many donations go to parties, so a low seat figure does not mean no money was raised. Named donors are shown only above $16,900.",
   "sources": "AEC 2025 results via Plain Politics; AEC boundaries March 2025; AEC Transparency Register; Parliament of Australia. Downloaded 25 Dec 2026. Not an official AEC product."
  },
@@ -11597,7 +12242,12 @@
   },
   "donations_2026_by_election": null,
   "mp_annual_returns": null,
-  "party_money_2024_25": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat.",
+  "party_money_2024_25": {
+   "party": "Labor",
+   "total_receipts": 161752717,
+   "itemised_donations": 29931769,
+   "text": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat."
+  },
   "about_donations": "As declared to the AEC. Many donations go to parties, so a low seat figure does not mean no money was raised. Named donors are shown only above $16,900.",
   "sources": "AEC 2025 results via Plain Politics; AEC boundaries March 2025; AEC Transparency Register; Parliament of Australia. Downloaded 25 Dec 2026. Not an official AEC product."
  },
@@ -11661,7 +12311,12 @@
   },
   "donations_2026_by_election": null,
   "mp_annual_returns": null,
-  "party_money_2024_25": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat.",
+  "party_money_2024_25": {
+   "party": "Labor",
+   "total_receipts": 161752717,
+   "itemised_donations": 29931769,
+   "text": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat."
+  },
   "about_donations": "As declared to the AEC. Many donations go to parties, so a low seat figure does not mean no money was raised. Named donors are shown only above $16,900.",
   "sources": "AEC 2025 results via Plain Politics; AEC boundaries March 2025; AEC Transparency Register; Parliament of Australia. Downloaded 25 Dec 2026. Not an official AEC product."
  },
@@ -11720,7 +12375,12 @@
   },
   "donations_2026_by_election": null,
   "mp_annual_returns": null,
-  "party_money_2024_25": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat.",
+  "party_money_2024_25": {
+   "party": "Labor",
+   "total_receipts": 161752717,
+   "itemised_donations": 29931769,
+   "text": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat."
+  },
   "about_donations": "As declared to the AEC. Many donations go to parties, so a low seat figure does not mean no money was raised. Named donors are shown only above $16,900.",
   "sources": "AEC 2025 results via Plain Politics; AEC boundaries March 2025; AEC Transparency Register; Parliament of Australia. Downloaded 25 Dec 2026. Not an official AEC product."
  },
@@ -11784,7 +12444,12 @@
   },
   "donations_2026_by_election": null,
   "mp_annual_returns": null,
-  "party_money_2024_25": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat.",
+  "party_money_2024_25": {
+   "party": "Labor",
+   "total_receipts": 161752717,
+   "itemised_donations": 29931769,
+   "text": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat."
+  },
   "about_donations": "As declared to the AEC. Many donations go to parties, so a low seat figure does not mean no money was raised. Named donors are shown only above $16,900.",
   "sources": "AEC 2025 results via Plain Politics; AEC boundaries March 2025; AEC Transparency Register; Parliament of Australia. Downloaded 25 Dec 2026. Not an official AEC product."
  },
@@ -11893,7 +12558,12 @@
   },
   "donations_2026_by_election": null,
   "mp_annual_returns": null,
-  "party_money_2024_25": "Liberal and LNP, all branches: $205,442,684 total receipts, including $32,705,191 itemised as donations. Includes money moved between branches. Not specific to this seat.",
+  "party_money_2024_25": {
+   "party": "Liberal and LNP",
+   "total_receipts": 205442684,
+   "itemised_donations": 32705191,
+   "text": "Liberal and LNP, all branches: $205,442,684 total receipts, including $32,705,191 itemised as donations. Includes money moved between branches. Not specific to this seat."
+  },
   "about_donations": "As declared to the AEC. Many donations go to parties, so a low seat figure does not mean no money was raised. Named donors are shown only above $16,900.",
   "sources": "AEC 2025 results via Plain Politics; AEC boundaries March 2025; AEC Transparency Register; Parliament of Australia. Downloaded 25 Dec 2026. Not an official AEC product."
  },
@@ -12101,7 +12771,12 @@
   },
   "donations_2026_by_election": null,
   "mp_annual_returns": null,
-  "party_money_2024_25": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat.",
+  "party_money_2024_25": {
+   "party": "Labor",
+   "total_receipts": 161752717,
+   "itemised_donations": 29931769,
+   "text": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat."
+  },
   "about_donations": "As declared to the AEC. Many donations go to parties, so a low seat figure does not mean no money was raised. Named donors are shown only above $16,900.",
   "sources": "AEC 2025 results via Plain Politics; AEC boundaries March 2025; AEC Transparency Register; Parliament of Australia. Downloaded 25 Dec 2026. Not an official AEC product."
  },
@@ -12288,7 +12963,12 @@
   },
   "donations_2026_by_election": null,
   "mp_annual_returns": null,
-  "party_money_2024_25": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat.",
+  "party_money_2024_25": {
+   "party": "Labor",
+   "total_receipts": 161752717,
+   "itemised_donations": 29931769,
+   "text": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat."
+  },
   "about_donations": "As declared to the AEC. Many donations go to parties, so a low seat figure does not mean no money was raised. Named donors are shown only above $16,900.",
   "sources": "AEC 2025 results via Plain Politics; AEC boundaries March 2025; AEC Transparency Register; Parliament of Australia. Downloaded 25 Dec 2026. Not an official AEC product."
  },
@@ -12387,7 +13067,12 @@
   },
   "donations_2026_by_election": null,
   "mp_annual_returns": null,
-  "party_money_2024_25": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat.",
+  "party_money_2024_25": {
+   "party": "Labor",
+   "total_receipts": 161752717,
+   "itemised_donations": 29931769,
+   "text": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat."
+  },
   "about_donations": "As declared to the AEC. Many donations go to parties, so a low seat figure does not mean no money was raised. Named donors are shown only above $16,900.",
   "sources": "AEC 2025 results via Plain Politics; AEC boundaries March 2025; AEC Transparency Register; Parliament of Australia. Downloaded 25 Dec 2026. Not an official AEC product."
  },
@@ -12463,7 +13148,12 @@
   },
   "donations_2026_by_election": null,
   "mp_annual_returns": null,
-  "party_money_2024_25": "Liberal and LNP, all branches: $205,442,684 total receipts, including $32,705,191 itemised as donations. Includes money moved between branches. Not specific to this seat.",
+  "party_money_2024_25": {
+   "party": "Liberal and LNP",
+   "total_receipts": 205442684,
+   "itemised_donations": 32705191,
+   "text": "Liberal and LNP, all branches: $205,442,684 total receipts, including $32,705,191 itemised as donations. Includes money moved between branches. Not specific to this seat."
+  },
   "about_donations": "As declared to the AEC. Many donations go to parties, so a low seat figure does not mean no money was raised. Named donors are shown only above $16,900.",
   "sources": "AEC 2025 results via Plain Politics; AEC boundaries March 2025; AEC Transparency Register; Parliament of Australia. Downloaded 25 Dec 2026. Not an official AEC product."
  },
@@ -12544,7 +13234,12 @@
   },
   "donations_2026_by_election": null,
   "mp_annual_returns": null,
-  "party_money_2024_25": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat.",
+  "party_money_2024_25": {
+   "party": "Labor",
+   "total_receipts": 161752717,
+   "itemised_donations": 29931769,
+   "text": "Labor, all branches: $161,752,717 total receipts, including $29,931,769 itemised as donations. Includes money moved between branches. Not specific to this seat."
+  },
   "about_donations": "As declared to the AEC. Many donations go to parties, so a low seat figure does not mean no money was raised. Named donors are shown only above $16,900.",
   "sources": "AEC 2025 results via Plain Politics; AEC boundaries March 2025; AEC Transparency Register; Parliament of Australia. Downloaded 25 Dec 2026. Not an official AEC product."
  },
@@ -12631,7 +13326,12 @@
   },
   "donations_2026_by_election": null,
   "mp_annual_returns": null,
-  "party_money_2024_25": "Liberal and LNP, all branches: $205,442,684 total receipts, including $32,705,191 itemised as donations. Includes money moved between branches. Not specific to this seat.",
+  "party_money_2024_25": {
+   "party": "Liberal and LNP",
+   "total_receipts": 205442684,
+   "itemised_donations": 32705191,
+   "text": "Liberal and LNP, all branches: $205,442,684 total receipts, including $32,705,191 itemised as donations. Includes money moved between branches. Not specific to this seat."
+  },
   "about_donations": "As declared to the AEC. Many donations go to parties, so a low seat figure does not mean no money was raised. Named donors are shown only above $16,900.",
   "sources": "AEC 2025 results via Plain Politics; AEC boundaries March 2025; AEC Transparency Register; Parliament of Australia. Downloaded 25 Dec 2026. Not an official AEC product."
  }
