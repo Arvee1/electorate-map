@@ -255,9 +255,13 @@ def _norm(name: str) -> str:
 
 
 def build_results(members, first_prefs, tcp) -> list[dict]:
-    # division formal total, for first-preference percentages
+    # division formal total, for first-preference percentages.  The AEC file
+    # carries an "Informal" pseudo-candidate (CandidateID 999) per division;
+    # it must not count towards the formal total.
     fp_totals: dict[str, int] = {}
     for row in first_prefs:
+        if row.get("CandidateID") == "999" or row.get("Surname") == "Informal":
+            continue
         fp_totals[row["DivisionID"]] = (
             fp_totals.get(row["DivisionID"], 0) + int(row["TotalVotes"] or 0)
         )
