@@ -174,59 +174,76 @@ def build_features(geojson: dict, seats: pd.DataFrame, colour_of) -> dict:
     return {"type": "FeatureCollection", "features": features}
 
 
-def add_legend(target, title: str, items: list[tuple[str, str]]) -> None:
-    """Add a categorical legend box to a folium Figure.
+def legend_html(title: str, items: list[tuple[str, str]] | None = None,
+                gradient: tuple[list[str], list[str]] | None = None,
+                note: str | None = None) -> str:
+    """HTML for the legend shown beside the map.
 
-    The legend is added to the figure's HTML rather than the map so that the
-    element renders in the page; a bare ``folium.Element`` attached to a Map
-    is dropped by folium's renderer.
+    ``items`` are (label, colour) swatches; ``gradient`` is (colours, tick
+    labels) for a continuous scale, drawn as a bar with evenly spaced ticks.
     """
-    rows = "".join(
-        f'<div style="display:flex;align-items:center;margin-bottom:3px;">'
-        f'<span style="background:{colour};width:14px;height:14px;'
-        f'display:inline-block;margin-right:6px;border:1px solid #555;'
-        f'border-radius:2px;"></span>'
-        f'<span style="font-size:12px;">{escape(label)}</span></div>'
-        for label, colour in items
-    )
-    html = (
-        '<div style="position:absolute;bottom:30px;left:12px;z-index:9999;'
-        'background:rgba(255,255,255,0.92);padding:8px 10px;border:1px solid #999;'
-        'border-radius:5px;box-shadow:0 1px 4px rgba(0,0,0,0.3);">'
-        f'<div style="font-weight:600;font-size:12px;margin-bottom:5px;">'
-        f"{escape(title)}</div>" + rows + "</div>"
-    )
-    target.get_root().html.add_child(folium.Element(html))
+    swatch = ('display:inline-block;width:14px;height:14px;flex:none;'
+              'margin-right:8px;border:1px solid #555;border-radius:2px;')
+    parts = [f'<div style="font-weight:600;font-size:14px;margin-bottom:8px;">'
+             f"{escape(title)}</div>"]
+    if gradient:
+        colours, ticks = gradient
+        parts.append(
+            f'<div style="height:14px;border:1px solid #555;border-radius:2px;'
+            f'background:linear-gradient(to right,{",".join(colours)});"></div>'
+            '<div style="display:flex;justify-content:space-between;'
+            'font-size:12px;margin:2px 0 8px;">'
+            + "".join(f"<span>{escape(t)}</span>" for t in ticks) + "</div>")
+    for label, colour in items or []:
+        parts.append(
+            f'<div style="display:flex;align-items:center;margin-bottom:5px;'
+            f'font-size:13px;"><span style="{swatch}background:{colour};"></span>'
+            f"<span>{escape(label)}</span></div>")
+    if note:
+        parts.append(f'<div style="font-size:12px;color:#666;margin-top:6px;">'
+                     f"{escape(note)}</div>")
+    return "".join(parts)
 
 
 def colouring(mode: str, seats: pd.DataFrame, party_names: dict[str, str]):
-    """Return (row -> colour function, legend items or branca colormap)."""
+    """Return (row -> colour function, legend HTML) for a colour mode."""
     if mode in ("winner", "current"):
         col = "PartyAb" if mode == "winner" else "CurrentPartyAb"
-        present = seats[col].value_counts().index.tolist()
-        items = [(party_names.get(p, p), party_colour(p)) for p in present]
+        counts = seats[col].value_counts()
+        items = [(f"{party_names.get(p, p)} ({n})", party_colour(p))
+                 for p, n in counts.items()]
         title = "Winning party (2025)" if mode == "winner" else "Current party"
-        return (lambda r: party_colour(r[col])), (title, items)
+        return (lambda r: party_colour(r[col])), legend_html(
+            title, items, note="Number of seats in brackets.")
     if mode == "margin":
-        items = [(c.capitalize(), MARGIN_COLOURS[c]) for c in MARGIN_CLASSES]
+        counts = seats["MarginClass"].value_counts()
+        items = [(f"{c.capitalize()} ({int(counts.get(c, 0))})", MARGIN_COLOURS[c])
+                 for c in MARGIN_CLASSES]
         return (lambda r: MARGIN_COLOURS.get(r["MarginClass"], MISSING_COLOUR)), \
-            ("Seat margin", items)
+            legend_html("Seat margin (2CP)", items,
+                        note="Marginal < 6 pts, fairly safe 6–10, safe > 10.")
     if mode == "swing":
-        cmap = cm.LinearColormap(
-            ["#1B4F9C", "#F7F7F7", "#E13940"], vmin=-SWING_LIMIT, vmax=SWING_LIMIT,
-            caption="Two-party swing to Labor (points; negative = away from Labor)")
+        colours = ["#1B4F9C", "#F7F7F7", "#E13940"]
+        cmap = cm.LinearColormap(colours, vmin=-SWING_LIMIT, vmax=SWING_LIMIT)
 
         def swing_colour(r):
             v = r["SwingToLabor"]
             if pd.isna(v):
                 return MISSING_COLOUR
             return cmap(max(-SWING_LIMIT, min(SWING_LIMIT, v)))
-        return swing_colour, cmap
+        lim = int(SWING_LIMIT)
+        return swing_colour, legend_html(
+            "Two-party swing to Labor (pts)",
+            [("No two-party figure", MISSING_COLOUR)],
+            gradient=(colours, [f"≤ −{lim}", "0", f"≥ +{lim}"]),
+            note="Blue: swing away from Labor. Red: swing to Labor.")
     # turnout
     lo, hi = float(seats["Turnout"].min()), float(seats["Turnout"].max())
     cmap = cm.linear.YlGnBu_09.scale(lo, hi)
-    cmap.caption = "Turnout (%)"
-    return (lambda r: cmap(r["Turnout"])), cmap
+    colours = [cmap(lo + (hi - lo) * i / 8) for i in range(9)]
+    return (lambda r: cmap(r["Turnout"])), legend_html(
+        "Turnout (%)",
+        gradient=(colours, [f"{lo:.1f}", f"{(lo + hi) / 2:.1f}", f"{hi:.1f}"]))
 
 
 # ---- page sections -------------------------------------------------------
@@ -250,6 +267,7 @@ def render_map(filtered: pd.DataFrame, geojson: dict, mode: str,
                    height=MAP_HEIGHT)
     fig.add_child(m)
 
+    legend = None
     if not filtered.empty:
         colour_of, legend = colouring(mode, filtered, party_names)
         features = build_features(geojson, filtered, colour_of)
@@ -269,15 +287,15 @@ def render_map(filtered: pd.DataFrame, geojson: dict, mode: str,
             popup=folium.GeoJsonPopup(fields=["popup"], labels=False,
                                       max_width=360),
         ).add_to(m)
-        if isinstance(legend, tuple):
-            add_legend(fig, *legend)
-        else:
-            legend.add_to(m)
 
-    # folium_static renders the map at a fixed height.  st_folium is avoided
-    # because its component iframe auto-sizes and leaves a large blank gap
-    # below the map; popups/tooltips work either way.
-    folium_static(fig, height=MAP_HEIGHT)
+    map_col, legend_col = st.columns([4, 1])
+    with map_col:
+        # folium_static renders the map at a fixed height.  st_folium is avoided
+        # because its component iframe auto-sizes and leaves a large blank gap
+        # below the map; popups/tooltips work either way.
+        folium_static(fig, width=None, height=MAP_HEIGHT)
+    if legend:
+        legend_col.markdown(legend, unsafe_allow_html=True)
 
 
 def first_prefs_chart(prefs: list[dict]) -> alt.Chart:
