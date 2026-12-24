@@ -52,6 +52,9 @@ RE_DON_TOTAL = re.compile(
 RE_CAND_DON = re.compile(
     r"^(?P<cand>.+) \((?P<party>.+)\): \$(?P<amt>[\d,]+) from (?P<donors>[\d,]+) donors?$")
 RE_NAMED = re.compile(r"^(?P<donor>.+): \$(?P<amt>[\d,]+) to (?P<to>.+)$")
+RE_PARTY_MONEY = re.compile(
+    r"^(?P<party>.+), all branches: \$(?P<total>[\d,]+) total receipts, "
+    r"including \$(?P<don>[\d,]+) itemised as donations\.")
 RE_ANNUAL = re.compile(r"^\$(?P<amt>[\d,]+) from (?P<donors>[\d,]+) donor\(s\)$")
 
 
@@ -121,6 +124,13 @@ def parse_placemark(pm: ET.Element) -> tuple[str, dict]:
             annual[k.rsplit(" ", 1)[-1]] = {"amount": num(m["amt"]),
                                             "donors": num(m["donors"])}
 
+    party_money = None
+    if d.get("Party-wide money 2024-25"):
+        m = must(RE_PARTY_MONEY, d["Party-wide money 2024-25"], name)
+        party_money = {"party": m["party"], "total_receipts": num(m["total"]),
+                       "itemised_donations": num(m["don"]),
+                       "text": d["Party-wide money 2024-25"]}
+
     party = d["Party"]
     if party not in PARTY_ABBR:
         raise ValueError(f"{name}: unknown party {party!r}; add it to PARTY_ABBR")
@@ -148,7 +158,7 @@ def parse_placemark(pm: ET.Element) -> tuple[str, dict]:
         "donations_2025": donations(d, "2025", name),
         "donations_2026_by_election": donations(d, "2026 by-election", name),
         "mp_annual_returns": dict(sorted(annual.items())) or None,
-        "party_money_2024_25": d.get("Party-wide money 2024-25") or None,
+        "party_money_2024_25": party_money,
         "about_donations": d.get("About the donations") or None,
         "sources": d.get("Sources") or None,
     }
